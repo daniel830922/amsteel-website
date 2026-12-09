@@ -18,7 +18,8 @@ function sendInquiry() {
     return;
   }
 
-  const btn = document.querySelector('.btn-primary[onclick="sendInquiry()"]');
+  // 현재 언어로 보이는 버튼(.ko 또는 .en)을 잡는다
+  const btn = document.querySelector('.btn-primary.' + lang + '[onclick="sendInquiry()"]');
   const origText = btn.textContent;
   btn.textContent = lang === 'ko' ? '발송 중...' : 'Sending...';
   btn.disabled = true;
