@@ -1,0 +1,68 @@
+# 에이엠스틸(AMSTEEL) 홈페이지
+
+GitHub Pages(`daniel830922/amsteel-website`, `main` 브랜치)로 배포하는 정적 사이트다. 빌드 도구는 없고 파일을 그대로 올린다.
+
+## 작업 규칙
+
+- 답변은 항상 한국어로 한다.
+- **push는 사용자가 요청할 때만 한다.** 커밋도 사용자가 원할 때만 하고, 요청이 없으면 변경 사항만 남겨 둔다.
+- 화면 디자인이나 동작을 바꾸는 수정은 사용자가 요청한 범위 안에서만 한다.
+- 문의 폼(`js/contact.js`)의 EmailJS 값(`YOUR_PUBLIC_KEY`, `YOUR_SERVICE_ID`, `YOUR_TEMPLATE_ID`)은 아직 미설정이다. 지금은 발송에 실패하면 `mailto:`로 대체된다. 사용자 요청 없이 손대지 않는다.
+
+## 파일 구조
+
+```
+index.html        마크업만 (CSS·JS는 외부 파일)
+css/style.css     전체 스타일 (디자인 토큰은 맨 위 :root)
+js/i18n.js        한/영 전환 — 전역 변수 lang 정의
+js/main.js        스무스 스크롤, 네비 활성화, 햄버거 메뉴, 맨 위로 버튼
+js/modal.js       인증서 4장 팝업, 제조 가능 범위 차트 팝업, Esc 닫기
+js/contact.js     문의 폼 (EmailJS → 실패 시 mailto)
+js/hero.js        히어로: 영상 → 사진 5장 슬라이드 → 영상 무한 반복
+images/           모든 이미지·영상
+```
+
+- JS는 모듈이 아닌 일반 `<script>`로, `</body>` 바로 앞에서 `i18n → main → modal → contact → hero` 순서로 불러온다. 파일끼리 전역(`lang`, `openCert` 등)을 공유하므로 `type="module"`로 바꾸지 않는다.
+- HTML의 `onclick="openCert(...)"`, `openSpecChart()`, `closeModal(...)`, `sendInquiry()`는 전역 함수를 호출한다. 함수 이름을 바꾸면 HTML도 함께 바꾼다.
+- 여러 파일에서 같은 이름으로 최상위 `let`/`const`를 선언하면 오류가 나서 페이지 전체가 멈춘다. 새 전역 이름을 만들 때 겹치지 않게 한다.
+
+## 디자인 토큰 (`css/style.css`의 `:root`)
+
+| 토큰 | 값 | 용도 |
+|---|---|---|
+| `--navy` / `--navy2` / `--navy3` | `#07122a` / `#0d1f45` / `#112558` | 어두운 배경(히어로, 네비, 푸터) |
+| `--blue` | `#1a56db` | 주 강조색, 버튼 |
+| `--cyan` / `--cyan2` | `#38bdf8` / `#0ea5e9` | 보조 강조, 그라데이션, 호버 |
+| `--silver` / `--silver2` | `#94a3b8` / `#cbd5e1` | 어두운 배경 위 보조 글자 |
+| `--light` | `#f0f4fb` | 밝은 섹션 배경 |
+| `--white` | `#fff` | 흰색 |
+| `--text` / `--muted` | `#1e293b` / `#64748b` | 본문 / 보조 글자 |
+| `--border` | `#e2e8f0` | 테두리 |
+| `--gold` | `#f59e0b` | 포인트(배지 등) |
+| `--ff` | `'Inter','Noto Sans KR',sans-serif` | 전체 글꼴 (Google Fonts에서 로드) |
+
+- 새 색상은 하드코딩하지 말고 위 토큰을 쓴다. 꼭 필요하면 `:root`에 토큰을 추가한다.
+- 반응형 기준: `1024px`, `900px`, `680px` (`max-width`).
+
+## 한/영 전환
+
+- 문구는 한국어 요소에 `class="ko"`, 영어 요소에 `class="en"`을 붙여 **둘 다** 마크업에 넣는다.
+- `body`의 클래스가 `lang-ko` 또는 `lang-en`이고, CSS가 반대 언어를 숨긴다. 블록 요소는 `display:block`, `span.ko`/`span.en`은 `inline`으로 보인다.
+- EN/KO 버튼(`#langBtn`)을 누르면 `js/i18n.js`가 `lang` 값과 `body` 클래스, 버튼 글자를 바꾼다.
+- 언어별로 다른 이미지는 JS에서 `src`를 바꾼다. 지금은 ISO 인증서 2장이 해당된다(`iso-9001-ko/en.jpg`, `iso-14001-ko/en.jpg`). `#img-iso9001`, `#img-iso14001`과 팝업(`openCert`) 두 곳 모두 처리한다.
+- 언어별 이미지를 추가하면 `-ko` / `-en` 접미사로 짝을 맞춘다.
+
+## 이미지 경로 규칙
+
+- 모든 이미지·영상은 `images/` 한 폴더에 둔다. `image/` 같은 다른 폴더는 만들지 않는다.
+- 파일 이름은 소문자 + 하이픈(`hero-1.jpg`, `iso-9001-ko.jpg`)으로 한다. GitHub Pages는 대소문자를 구분하므로 `Sendzimir.jpg`와 `sendzimir.jpg`는 다른 파일이다.
+- 경로는 항상 상대경로를 쓴다. 사이트가 `/amsteel-website/` 하위 경로에서 열리므로 `/images/...`처럼 `/`로 시작하는 경로는 깨진다.
+  - HTML·JS에서: `./images/파일명`
+  - CSS에서: `../images/파일명` (CSS 파일 위치 기준)
+- 히어로 슬라이드는 `images/hero-1.jpg` ~ `hero-5.jpg`, 영상은 `images/hero-video.mp4`다.
+
+## 로컬 확인
+
+`file://`로 열면 영상이 재생되지 않을 수 있으니 로컬 서버로 연다. 예: 폴더에서 `npx serve` 또는 `python -m http.server` 실행 후 브라우저에서 열기.
+
+확인할 것: 한/영 전환과 ISO 이미지 교체, 히어로 반복(영상 약 8초 → 사진 5장 각 3.5초 → 다시 영상), 인증서 4장·제조 범위 팝업(✕, 바깥 클릭, Esc로 닫힘), 스크롤 시 맨 위로 버튼과 네비 활성화, 모바일 폭에서 햄버거 메뉴.
