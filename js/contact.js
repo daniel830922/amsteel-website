@@ -4,7 +4,7 @@
 //   수신 주소를 바꾸거나 다른 곳으로 보내는 데 쓸 수 없다.
 //   비밀번호·SMTP 정보·비공개 API 키는 절대 이 파일에 넣지 않는다.
 // ※ 키를 비워 두면 발송하지 않고, 메일 프로그램(mailto)으로 보낼지 묻는다.
-const WEB3FORMS_ACCESS_KEY = '';
+const WEB3FORMS_ACCESS_KEY = 'a06cdaf2-eda8-47e4-8056-55818742bd2a';
 const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
 const INQUIRY_TO = 'sccho@amsteel.co.kr';
 
