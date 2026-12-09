@@ -7,7 +7,16 @@ GitHub Pages(`daniel830922/amsteel-website`, `main` 브랜치)로 배포하는 �
 - 답변은 항상 한국어로 한다.
 - **push는 사용자가 요청할 때만 한다.** 커밋도 사용자가 원할 때만 하고, 요청이 없으면 변경 사항만 남겨 둔다.
 - 화면 디자인이나 동작을 바꾸는 수정은 사용자가 요청한 범위 안에서만 한다.
-- 문의 폼(`js/contact.js`)의 EmailJS 값(`YOUR_PUBLIC_KEY`, `YOUR_SERVICE_ID`, `YOUR_TEMPLATE_ID`)은 아직 미설정이다. 지금은 발송에 실패하면 `mailto:`로 대체된다. 사용자 요청 없이 손대지 않는다.
+- 저장소는 public이다. 비밀번호, SMTP 계정, 비공개 API 키는 절대 커밋하지 않는다.
+
+## 문의 폼 (`js/contact.js`)
+
+- [Web3Forms](https://web3forms.com)로 `sccho@amsteel.co.kr`에 발송한다. 서버가 없으므로 브라우저에서 `https://api.web3forms.com/submit`로 바로 보낸다.
+- `WEB3FORMS_ACCESS_KEY`는 공개돼도 되는 값이다. 등록된 수신 주소로만 보낼 수 있다. 비어 있으면 발송하지 않고 mailto로 보낼지 묻는다.
+- 스팸 방지: 숨은 허니팟 칸 `#f-website`(CSS `.hp-field`)가 채워졌거나 페이지를 연 지 3초 안에 보내면 봇으로 보고, 성공 메시지만 띄우고 발송하지 않는다.
+- 필수값은 이름, 이메일(형식 검사 포함), 문의 내용이다. 발송 중에는 한/영 버튼을 모두 비활성화해 중복 클릭을 막는다.
+- 메시지는 `INQUIRY_MSG`에 한/영 쌍으로 둔다. 실패하면 mailto로 보낼지 확인창으로 묻는다.
+- 무료 한도는 월 250건이다. 하이웍스에서 Web3Forms 발신 주소를 스팸 허용 목록에 넣어 두어야 한다.
 
 ## 파일 구조
 
@@ -17,7 +26,7 @@ css/style.css     전체 스타일 (디자인 토큰은 맨 위 :root)
 js/i18n.js        한/영 전환 — 전역 변수 lang 정의
 js/main.js        스무스 스크롤, 네비 활성화, 햄버거 메뉴, 맨 위로 버튼
 js/modal.js       인증서 4장 팝업, 제조 가능 범위 차트 팝업, Esc 닫기
-js/contact.js     문의 폼 (EmailJS → 실패 시 mailto)
+js/contact.js     문의 폼 (Web3Forms 발송, 실패 시 mailto 확인)
 js/hero.js        히어로: 영상 → 사진 5장 슬라이드 → 영상 무한 반복
 images/           모든 이미지·영상
 ```

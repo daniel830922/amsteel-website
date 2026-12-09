@@ -249,6 +249,7 @@ tr:nth-child(even){background:rgba(26,86,219,.03)}
 .fg input,.fg textarea{width:100%;padding:11px 14px;border:1.5px solid var(--border);border-radius:9px;font-size:13.5px;background:#fff;color:var(--text);outline:none;transition:border .2s;font-family:var(--ff)}
 .fg input:focus,.fg textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(26,86,219,.08)}
 .fg textarea{resize:vertical;min-height:110px}
+.hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 
 /* ── FOOTER ── */
 footer{background:linear-gradient(150deg,#05101f 0%,#0b1c3e 50%,#050f22 100%);color:var(--silver);padding:64px 5% 32px}
