@@ -24,7 +24,7 @@ GitHub Pages(`daniel830922/amsteel-website`, `main` 브랜치)로 배포하는 �
 index.html        마크업만 (CSS·JS는 외부 파일)
 css/style.css     전체 스타일 (디자인 토큰은 맨 위 :root)
 js/i18n.js        한/영 전환 — 전역 변수 lang 정의
-js/main.js        스무스 스크롤, 네비 활성화·배경 전환, 햄버거 메뉴, 맨 위로 버튼
+js/main.js        전체 메뉴(가운데 동그라미 버튼), 스무스 스크롤, 현재 섹션 표시, 네비 배경, 등장 효과, 맨 위로 버튼
 js/modal.js       인증서 4장 팝업, 제조 가능 범위 차트 팝업, Esc 닫기
 js/contact.js     문의 폼 (Web3Forms 발송, 실패 시 mailto 확인)
 js/hero.js        히어로: 영상 → 사진 5장 슬라이드 → 영상 무한 반복
@@ -51,7 +51,15 @@ images/           모든 이미지·영상
 
 - 새 색상은 하드코딩하지 말고 위 토큰을 쓴다. 꼭 필요하면 `:root`에 토큰을 추가한다.
 - 스타일 원칙: 그림자·그라데이션·이모지·둥근 카드를 쓰지 않는다. 모서리 2px, 1px 구분선, 숫자는 mono.
-- 반응형 기준: `1080px`(햄버거 메뉴로 전환), `640px` (`max-width`).
+- 반응형 기준: `1599px`(오른쪽 섹션 표시 숨김), `1080px`(1단 배치), `640px` (`max-width`).
+
+## 화면 구성
+
+- 섹션: 첫 화면(`#home`) → 01 About → 02 Products → 03 Applications → 04 Facility → 05 News → 06 Contact → 푸터. 번호를 바꾸면 전체 메뉴(`#navLinks`), 오른쪽 섹션 표시(`#secDots`), 각 섹션의 `.sec-label` 세 곳을 함께 고친다.
+- 메뉴: 상단 가운데 동그라미 버튼(`#hamburger`)이 전체 메뉴 오버레이(`#navLinks.menu`)를 연다. 모든 화면 폭에서 같은 메뉴를 쓴다. Esc·메뉴 항목 클릭으로 닫힌다.
+- 현재 섹션: 상단 바 `#navSec`(예: 04 / 06 FACILITY)와 1600px 이상 화면의 오른쪽 `#secDots`가 표시한다.
+- 자석 스크롤: `html{scroll-snap-type:y proximity}` + `.hero,.sec{scroll-snap-align:start}`. 섹션 시작점 근처에서 멈추면 섹션 맨 위에 맞춘다. 섹션이 화면보다 길어서 `mandatory`는 쓰지 않는다.
+- 공정 흐름: INCOMING → ZRM → BAL → DGL → TLL → QC/QA → DELIVERY. 아래에 핵심 4개 라인 단면도(`images/process-*.webp`, 원본은 `_originals/`)를 가로 스크롤로 잇는다. 단면도 바탕색은 `--line-bg`(`#ECEEF2`)와 맞춘다.
 
 ## CI 로고
 

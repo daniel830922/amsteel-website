@@ -14,13 +14,17 @@
   --ci-dark:#3E3A39;    /* CI 공식 다크 */
   --ci-gray:#9FA0A0;    /* CI 공식 그레이 */
   --line-dark:rgba(255,255,255,.16);
+  --line-bg:#ECEEF2;    /* 공정 단면도 바탕 (그림 배경과 맞춤) */
   --ff:'Pretendard Variable',Pretendard,-apple-system,'Noto Sans KR',sans-serif;
   --mono:'JetBrains Mono',ui-monospace,monospace;
   --max:1360px;
   --gutter:clamp(20px,4vw,56px);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-snap-type:y proximity}
+html.no-scroll{overflow:hidden}
+/* 자석 스크롤: 섹션 시작점 근처에서 멈추면 섹션 맨 위에 딱 맞춘다 */
+.hero,.sec{scroll-snap-align:start}
 body{font-family:var(--ff);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden;word-break:keep-all}
 img,video{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
@@ -52,17 +56,63 @@ body.lang-ko .ko.ix,body.lang-en .en.ix{display:inline-flex!important}
 .nav.scrolled .wrap{height:68px;border-bottom-color:transparent}
 .nav.scrolled .ci{height:34px}
 .nav .ci{transition:height .3s}
-.nav-links{display:flex;align-items:center;gap:36px;font-size:14.5px;font-weight:500}
-.nav-links a{opacity:.72;transition:opacity .2s;position:relative}
-.nav-links a:hover,.nav-links a.active{opacity:1}
-.nav-links a.active::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;background:var(--accent)}
+/* 가운데 동그라미 메뉴 버튼 */
+.nav .wrap{position:relative}
+.menu-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border:1px solid rgba(255,255,255,.55);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;transition:background .25s,border-color .25s}
+.menu-btn:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.menu-btn span{display:block;width:20px;height:1.5px;background:#fff;transition:transform .3s}
+.nav.menu-open .menu-btn span:first-child{transform:translateY(3.75px) rotate(45deg)}
+.nav.menu-open .menu-btn span:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+.nav.scrolled .menu-btn{width:48px;height:48px}
+.nav.menu-open{background:transparent!important;backdrop-filter:none!important}
+.nav.menu-open .wrap{border-bottom-color:var(--line-dark)!important}
+
+/* 전체 메뉴 오버레이 */
+.menu{position:fixed;inset:0;z-index:95;background:var(--ink);color:#fff;display:flex;align-items:center;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;overflow-y:auto}
+.menu.open{opacity:1;visibility:visible}
+.menu-inner{width:100%;display:grid;grid-template-columns:2fr 1fr;gap:var(--gutter);align-items:end;padding-top:120px;padding-bottom:64px}
+.menu-list{list-style:none;border-top:1px solid var(--line-dark)}
+.menu-list li{border-bottom:1px solid var(--line-dark);opacity:0;transform:translateY(16px);transition:opacity .4s,transform .4s}
+.menu.open .menu-list li{opacity:1;transform:none}
+.menu.open .menu-list li:nth-child(2){transition-delay:.04s}.menu.open .menu-list li:nth-child(3){transition-delay:.08s}.menu.open .menu-list li:nth-child(4){transition-delay:.12s}.menu.open .menu-list li:nth-child(5){transition-delay:.16s}.menu.open .menu-list li:nth-child(6){transition-delay:.2s}
+.menu-list a{display:grid;grid-template-columns:72px 1fr auto;align-items:baseline;gap:16px;padding:18px 0;transition:color .2s,padding .3s}
+.menu-list .n{font-family:var(--mono);font-size:14px;color:var(--accent)}
+.menu-list .t{font-size:clamp(28px,4vw,52px);font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.menu-list .s{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--steel-500)}
+body.lang-en .menu-list .s{visibility:hidden}
+.menu-list a:hover{padding-left:12px}
+.menu-list a:hover .t,.menu-list a.active .t{color:var(--accent)}
+.menu-side{font-size:14px;color:var(--steel-300)}
+.menu-side .slogan{margin:0 0 28px;color:#fff}
+.menu-side dl > div{padding:12px 0;border-top:1px solid var(--line-dark)}
+.menu-side dt{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--steel-500)}
+.menu-side dd{margin-top:4px}
+
+/* 오른쪽 섹션 위치 표시 */
+/* 상단 바: 지금 보고 있는 섹션 번호 */
+.nav-sec{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--steel-300);opacity:0;transition:opacity .3s}
+.nav-sec.show{opacity:1}
+.nav-sec b{color:var(--accent);font-weight:500}
+.nav-sec b::after{content:" / 06";color:var(--steel-500)}
+.sec-dots{position:fixed;right:28px;top:50%;transform:translateY(-50%);z-index:80;display:flex;flex-direction:column;gap:14px;opacity:0;pointer-events:none;transition:opacity .4s;color:var(--ink)}
+.sec-dots.show{opacity:1;pointer-events:auto}
+.sec-dots.on-dark{color:#fff}
+.sec-dots a{display:flex;align-items:center;justify-content:flex-end;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:.08em}
+.sec-dots .n{opacity:.35;transition:opacity .2s}
+.sec-dots .l{max-width:0;overflow:hidden;white-space:nowrap;text-transform:uppercase;opacity:0;transition:max-width .3s,opacity .3s}
+.sec-dots a::after{content:"";width:14px;height:1px;background:currentColor;opacity:.35;transition:width .3s,opacity .3s,background .3s}
+.sec-dots a.active .n,.sec-dots a:hover .n{opacity:1}
+.sec-dots a.active .l,.sec-dots a:hover .l{max-width:120px;opacity:1}
+.sec-dots a.active::after{width:28px;opacity:1;background:var(--accent)}
+
+/* 등장 효과 */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
 .nav-right{display:flex;align-items:center;gap:18px}
 .lang-btn{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;height:34px;padding:0 10px;border:1px solid var(--line-dark);border-radius:2px;opacity:.85;transition:opacity .2s,border-color .2s}
 .lang-btn:hover{opacity:1;border-color:rgba(255,255,255,.5)}
 .btn-line{align-items:center;gap:10px;height:42px;padding:0 20px;border:1px solid rgba(255,255,255,.5);border-radius:2px;font-size:14px;font-weight:600;transition:background .2s,color .2s,border-color .2s}
 .btn-line:hover{background:var(--white);color:var(--ink);border-color:var(--white)}
-.hamburger{display:none;flex-direction:column;gap:5px;padding:8px 4px}
-.hamburger span{display:block;width:22px;height:1.5px;background:#fff}
 
 /* ───────── HERO ───────── */
 .hero{position:relative;min-height:max(720px,100svh);color:var(--white);background:var(--ink);overflow:hidden;display:flex;flex-direction:column}
@@ -131,6 +181,7 @@ body.lang-ko .tag.en,body.lang-en .tag.ko{display:none!important}
 .history .y{font-family:var(--mono);font-size:22px;font-weight:400}
 .history li:last-child .y{color:var(--accent)}
 .history p{margin-top:10px;font-size:14px;line-height:1.65;color:var(--steel-700)}
+.history .sub{font-size:12.5px;color:var(--steel-500)}
 
 /* ───────── 02 제품 ───────── */
 .prod{display:grid;grid-template-columns:56px 1.1fr 1.4fr 1fr;gap:32px;padding:44px 0;border-bottom:1px solid var(--steel-100);align-items:start}
@@ -201,7 +252,21 @@ body.lang-ko .tag.en,body.lang-en .tag.ko{display:none!important}
 .flow ol{list-style:none;margin-top:24px;display:grid;grid-template-columns:repeat(7,1fr);border-top:2px solid var(--ink)}
 .flow li{position:relative;padding:22px 16px 0 0}
 .flow li::before{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;background:var(--paper);border:2px solid var(--ink);border-radius:50%}
-.flow li.hl::before{background:var(--accent);border-color:var(--accent)}
+.flow li:hover::before{background:var(--accent);border-color:var(--accent)}
+/* 핵심 공정 단면도 — 4개 라인을 한 줄로 이어서 가로 스크롤 */
+.lines-head{margin-top:72px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:15.5px;font-weight:600}
+.lines-head .hint{font-family:var(--mono);font-size:12px;font-weight:400;color:var(--steel-500)}
+.lines{margin-top:18px;display:flex;align-items:stretch;overflow-x:auto;scroll-snap-type:x proximity;background:var(--line-bg);border:1px solid var(--steel-100);scrollbar-width:thin}
+.line{flex:0 0 auto;scroll-snap-align:start;padding:20px 0 16px}
+.line figcaption{display:flex;align-items:baseline;gap:10px;padding:0 24px;white-space:nowrap}
+.line .code{font-family:var(--mono);font-size:12px;color:var(--accent)}
+.line figcaption b{font-size:16px}
+.line figcaption small{font-size:13px;color:var(--steel-500)}
+.line img{display:block;height:clamp(110px,12vw,160px);width:auto;max-width:none;margin-top:12px}
+/* 라인 사이 연결: 코일이 다음 라인으로 넘어가는 화살표 */
+.line-join{flex:0 0 auto;width:44px;position:relative}
+.line-join::before{content:"";position:absolute;left:6px;right:10px;top:58%;border-top:1.5px dashed var(--steel-500)}
+.line-join::after{content:"";position:absolute;right:6px;top:58%;width:8px;height:8px;border-top:1.5px solid var(--steel-500);border-right:1.5px solid var(--steel-500);transform:translateY(-50%) rotate(45deg)}
 .flow .code{font-family:var(--mono);font-size:12px;color:var(--steel-500)}
 .flow .name{margin-top:6px;font-size:15.5px;font-weight:600}
 
@@ -265,12 +330,10 @@ body.lang-ko .news .date b.en,body.lang-en .news .date b.ko{display:none!importa
 .modal img{display:block;max-width:100%;max-height:88vh;box-shadow:0 24px 80px rgba(0,0,0,.5)}
 
 /* ───────── 반응형 ───────── */
+/* 오른쪽 섹션 표시는 본문과 겹치지 않는 넓은 화면에서만 */
+@media (max-width:1599px){ .sec-dots{display:none} }
 @media (max-width:1080px){
-  .hamburger{display:flex}
-  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:rgba(10,15,26,.97);padding:8px var(--gutter) 20px}
-  .nav-links.open{display:flex}
-  .nav-links a{padding:14px 0;border-bottom:1px solid var(--line-dark);opacity:.9}
-  .nav-links a.active::after{display:none}
+  .menu-inner{grid-template-columns:1fr;align-items:start}
   .feature{grid-template-columns:1fr}
   .fac{grid-template-columns:200px 1fr;gap:12px 28px;align-items:start}
   .fac > .idx{display:none}
@@ -294,6 +357,11 @@ body.lang-ko .news .date b.en,body.lang-en .news .date b.ko{display:none!importa
   .nav .wrap,.nav.scrolled .wrap{height:64px}
   .nav .ci,.nav.scrolled .ci{height:30px}
   .nav-right{gap:12px}
+  .nav-sec{display:none}
+  .menu-btn,.nav.scrolled .menu-btn{width:44px;height:44px}
+  .menu-list a{grid-template-columns:44px 1fr;padding:14px 0}
+  .menu-list .s{display:none}
+  body .lines-head span.hint{display:none!important}
   body .nav-right .btn-line.ix{display:none!important}
   .hero-stats{grid-template-columns:repeat(2,1fr)}
   .hstat{padding:22px 12px 26px 0}
