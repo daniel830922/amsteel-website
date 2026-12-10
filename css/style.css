@@ -126,6 +126,19 @@ body.lang-en .menu-list .s{visibility:hidden}
 .hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:1;transition:opacity 1.8s}
 .hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.8s ease}
 .hero-slide.active{opacity:1}
+/* 리본 인트로 → 흰 빛 → 항공 영상. 인트로 중에는 어두운 덧칠과 글자를 숨긴다 */
+.hero-media .hero-intro{transition:none}
+.hero-flash{position:absolute;inset:0;z-index:1;background:#fff;opacity:0;pointer-events:none;transition:opacity 1.6s ease}
+.hero-flash.on{opacity:1;transition:none}
+.hero::before{transition:opacity 1.6s ease}
+.js-intro:not(.intro-done) .hero::before{opacity:0}
+.hero-body > *{transition:opacity 1.1s ease,transform 1.1s ease}
+.js-intro:not(.intro-done) .hero-body > *{opacity:0;transform:translateY(18px)}
+.intro-done .hero-body > .eyebrow{transition-delay:.5s}
+.intro-done .hero-body > h1{transition-delay:.7s}
+.intro-done .hero-body > .hero-lead{transition-delay:.95s}
+.intro-done .hero-body > .hero-cta{transition-delay:1.15s}
+.intro-done .hero-body > .hero-stats{transition-delay:1.35s}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;
   background:
     linear-gradient(90deg,rgba(10,15,26,.94) 0%,rgba(10,15,26,.84) 40%,rgba(10,15,26,.45) 70%,rgba(10,15,26,.25) 100%),

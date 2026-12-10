@@ -8,6 +8,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./css/style.css">
+<!-- 첫 화면 리본 인트로: 재생 중에는 첫 화면 글자를 숨긴다. js/hero.js 가 끝나면 intro-done 을 붙인다.
+     스크립트가 어떤 이유로든 멈춰도 14초 뒤에는 글자가 나타나게 안전장치를 둔다. -->
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js-intro');setTimeout(function(){document.documentElement.classList.add('intro-done')},14000)}</script>
 </head>
 <body class="lang-ko">
 
@@ -59,12 +62,14 @@
 <!-- HERO -->
 <section class="hero" id="home">
   <div class="hero-media">
-    <video id="hero-video" src="./images/hero-video.mp4" poster="./images/hero-poster.webp" autoplay muted playsinline></video>
+    <video id="hero-video" src="./images/hero-video.mp4" poster="./images/hero-poster.webp" muted playsinline preload="auto"></video>
     <div class="hero-slide" style="background-image:url('./images/hero-1.webp')"></div>
     <div class="hero-slide" style="background-image:url('./images/hero-2.webp')"></div>
     <div class="hero-slide" style="background-image:url('./images/hero-3.webp')"></div>
     <div class="hero-slide" style="background-image:url('./images/hero-4.webp')"></div>
     <div class="hero-slide" style="background-image:url('./images/hero-5.webp')"></div>
+    <video id="hero-intro" class="hero-intro" src="./images/hero-intro.mp4" autoplay muted playsinline preload="auto"></video>
+    <div class="hero-flash" aria-hidden="true"></div>
   </div>
 
   <div class="hero-body wrap">
