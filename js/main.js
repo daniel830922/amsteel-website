@@ -19,9 +19,20 @@ window.addEventListener('scroll', () => {
   });
 });
 
-// ── 햄버거 ──
+// ── 네비 배경: 첫 화면을 벗어나면 어두운 배경을 깐다 ──
+const navbar = document.getElementById('navbar');
+const updateNavBg = () => navbar.classList.toggle('scrolled', window.scrollY > 40);
+window.addEventListener('scroll', updateNavBg);
+updateNavBg();
+
+// ── 햄버거 (모바일 메뉴) — 메뉴 항목을 누르면 닫는다 ──
+const navLinks = document.getElementById('navLinks');
 document.getElementById('hamburger').addEventListener('click', () => {
-  document.getElementById('navLinks').classList.toggle('open');
+  navLinks.classList.toggle('open');
+  navbar.classList.add('scrolled');
+});
+navLinks.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => navLinks.classList.remove('open'));
 });
 
 // ── 맨 위로 버튼 ──

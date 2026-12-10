@@ -4,583 +4,429 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AMSTEEL | 에이엠스틸</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./css/style.css">
 </head>
 <body class="lang-ko">
 
 <!-- NAV -->
-<nav id="navbar">
-  <a href="#home" class="logo">
-    <svg viewBox="0 0 220 42" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <polygon points="2,38 8,38 20,6 14,6" fill="white"/>
-      <polygon points="14,38 20,38 32,6 26,6" fill="white"/>
-      <text x="36" y="30" font-family="'Inter',sans-serif" font-size="26" font-weight="900" fill="white" letter-spacing="1">AMSTEEL</text>
-      <text x="36" y="41" font-family="'Inter',sans-serif" font-size="8.5" font-weight="400" fill="#64748b" letter-spacing="3">ADVANCED MATERIAL</text>
-    </svg>
-  </a>
-  <div class="nav-links" id="navLinks">
-    <a href="#home" class="ko">홈</a>
-    <a href="#home" class="en">Home</a>
-    <a href="#about" class="ko">회사소개</a>
-    <a href="#about" class="en">About</a>
-    <a href="#products" class="ko">제품소개</a>
-    <a href="#products" class="en">Products</a>
-    <a href="#facility" class="ko">제조설비</a>
-    <a href="#facility" class="en">Facility</a>
-    <a href="#news" class="ko">뉴스</a>
-    <a href="#news" class="en">News</a>
-    <a href="#contact" class="ko">문의</a>
-    <a href="#contact" class="en">Contact</a>
-    <button class="lang-btn" id="langBtn">EN</button>
+<nav class="nav" id="navbar">
+  <div class="wrap">
+    <a href="#home" class="logo" aria-label="AMSTEEL 홈"><svg class="ci" viewBox="0 0 226.77 50.96" role="img" aria-label="AMSTEEL Advanced Material"><path class="logo-mark" d="M14.87,0.48L0.00,32.54L8.13,32.54L22.99,0.48Z"/><path class="logo-type" d="M60.45,47.97L61.97,47.97L61.21,43.35ZM64.05,50.86L62.46,50.86L62.19,49.20L60.25,49.20L59.98,50.86L58.53,50.86L60.13,41.73L62.44,41.73Z"/><path class="logo-type" d="M67.79,43.04L67.79,49.56L68.68,49.56C68.93,49.56 69.13,49.49 69.27,49.36C69.41,49.23 69.49,49.00 69.49,48.67L69.49,43.92C69.49,43.59 69.41,43.36 69.27,43.23C69.13,43.10 68.93,43.04 68.68,43.04ZM66.22,41.73L68.71,41.73C69.50,41.73 70.10,41.93 70.48,42.31C70.87,42.69 71.06,43.25 71.06,43.99L71.06,48.61C71.06,49.34 70.87,49.90 70.48,50.29C70.10,50.67 69.50,50.86 68.71,50.86L66.22,50.86Z"/><path class="logo-type" d="M75.87,49.18L77.07,41.73L78.52,41.73L76.97,50.86L74.62,50.86L73.07,41.73L74.66,41.73Z"/><path class="logo-type" d="M81.83,47.97L83.35,47.97L82.59,43.35ZM85.43,50.86L83.84,50.86L83.57,49.20L81.63,49.20L81.36,50.86L79.91,50.86L81.52,41.73L83.83,41.73Z"/><path class="logo-type" d="M89.00,44.25L89.00,50.86L87.58,50.86L87.58,41.73L89.56,41.73L91.18,47.20L91.18,41.73L92.59,41.73L92.59,50.86L90.97,50.86Z"/><path class="logo-type" d="M99.73,47.46L99.73,48.67C99.73,49.41 99.53,49.98 99.13,50.37C98.74,50.77 98.15,50.96 97.38,50.96C96.60,50.96 96.02,50.77 95.62,50.37C95.23,49.98 95.03,49.41 95.03,48.67L95.03,43.92C95.03,43.19 95.23,42.62 95.62,42.22C96.02,41.83 96.60,41.63 97.38,41.63C98.15,41.63 98.74,41.83 99.13,42.22C99.53,42.62 99.73,43.19 99.73,43.92L99.73,44.81L98.24,44.81L98.24,43.83C98.24,43.50 98.16,43.27 98.02,43.13C97.87,43.00 97.67,42.93 97.42,42.93C97.17,42.93 96.97,43.00 96.83,43.13C96.68,43.27 96.60,43.50 96.60,43.83L96.60,48.76C96.60,49.09 96.68,49.32 96.83,49.45C96.97,49.58 97.17,49.65 97.42,49.65C97.67,49.65 97.87,49.58 98.02,49.45C98.16,49.32 98.24,49.09 98.24,48.76L98.24,47.46Z"/><path class="logo-type" d="M103.70,45.58L105.87,45.58L105.87,46.88L103.70,46.88L103.70,49.56L106.43,49.56L106.43,50.86L102.12,50.86L102.12,41.73L106.43,41.73L106.43,43.04L103.70,43.04Z"/><path class="logo-type" d="M110.41,43.04L110.41,49.56L111.30,49.56C111.55,49.56 111.75,49.49 111.89,49.36C112.03,49.23 112.11,49.00 112.11,48.67L112.11,43.92C112.11,43.59 112.03,43.36 111.89,43.23C111.75,43.10 111.55,43.04 111.30,43.04ZM108.84,41.73L111.33,41.73C112.12,41.73 112.72,41.93 113.10,42.31C113.49,42.69 113.68,43.25 113.68,43.99L113.68,48.61C113.68,49.34 113.49,49.90 113.10,50.29C112.72,50.67 112.12,50.86 111.33,50.86L108.84,50.86Z"/><path class="logo-type" d="M123.12,48.21L124.19,41.74L126.39,41.74L126.39,50.86L124.90,50.86L124.90,44.32L123.81,50.86L122.31,50.86L121.14,44.41L121.14,50.86L119.76,50.86L119.76,41.74L121.96,41.74Z"/><path class="logo-type" d="M130.48,47.97L132.00,47.97L131.24,43.35ZM134.07,50.86L132.48,50.86L132.21,49.20L130.27,49.20L130.00,50.86L128.55,50.86L130.16,41.73L132.47,41.73Z"/><path class="logo-type" d="M135.24,41.73L140.11,41.73L140.11,43.04L138.46,43.04L138.46,50.86L136.88,50.86L136.88,43.04L135.24,43.04Z"/><path class="logo-type" d="M143.81,45.58L145.98,45.58L145.98,46.88L143.81,46.88L143.81,49.56L146.54,49.56L146.54,50.86L142.24,50.86L142.24,41.73L146.54,41.73L146.54,43.04L143.81,43.04Z"/><path class="logo-type" d="M150.52,43.04L150.52,45.84L151.14,45.84C151.44,45.84 151.67,45.77 151.84,45.63C152.00,45.49 152.09,45.24 152.09,44.88L152.09,43.98C152.09,43.65 152.02,43.41 151.89,43.26C151.76,43.11 151.56,43.04 151.28,43.04ZM152.25,50.86C152.23,50.80 152.21,50.74 152.19,50.69C152.17,50.64 152.15,50.57 152.14,50.50C152.12,50.42 152.11,50.32 152.11,50.20C152.10,50.07 152.10,49.92 152.10,49.74L152.10,48.30C152.10,47.88 152.02,47.58 151.86,47.41C151.69,47.23 151.43,47.14 151.07,47.14L150.52,47.14L150.52,50.86L148.95,50.86L148.95,41.73L151.33,41.73C152.15,41.73 152.74,41.91 153.11,42.26C153.48,42.60 153.66,43.13 153.66,43.83L153.66,44.55C153.66,45.49 153.32,46.11 152.63,46.40C153.03,46.55 153.31,46.79 153.46,47.13C153.60,47.46 153.68,47.87 153.68,48.34L153.68,49.75C153.68,49.98 153.69,50.18 153.71,50.35C153.73,50.51 153.77,50.69 153.85,50.86Z"/><path class="logo-type" d="M156.15,41.73L157.72,41.73L157.72,50.86L156.15,50.86Z"/><path class="logo-type" d="M161.81,47.97L163.33,47.97L162.57,43.35ZM165.41,50.86L163.82,50.86L163.54,49.20L161.61,49.20L161.34,50.86L159.89,50.86L161.49,41.73L163.80,41.73Z"/><path class="logo-type" d="M167.57,41.73L169.15,41.73L169.15,49.56L171.75,49.56L171.75,50.86L167.57,50.86Z"/><path class="logo-type" d="M136.52,0.89L107.30,0.89L110.65,7.32L118.76,7.32L118.76,32.39L125.46,32.39L125.46,7.32L133.18,7.32Z"/><path class="logo-type" d="M165.08,19.75L165.08,13.19L140.38,13.19L140.38,32.39L165.08,32.39L165.08,25.83L147.03,25.83L147.03,19.75Z"/><path class="logo-type" d="M105.88,22.85C105.88,17.59 101.60,13.31 96.34,13.31L85.74,13.31C84.15,13.31 82.85,12.02 82.85,10.43C82.85,8.84 84.15,7.55 85.74,7.55L103.33,7.55L103.33,0.89L85.57,0.89C80.31,0.89 76.03,5.17 76.03,10.43C76.03,15.69 80.31,19.97 85.57,19.97L96.19,19.97C97.78,19.97 99.07,21.26 99.07,22.85C99.07,24.44 97.78,25.73 96.19,25.73L77.58,25.73L77.58,32.39L96.34,32.39C101.60,32.39 105.88,28.11 105.88,22.85"/><path class="logo-type" d="M140.38,1.02L140.38,7.54L162.74,7.54L166.08,1.02Z"/><path class="logo-type" d="M195.94,19.75L195.94,13.19L171.24,13.19L171.24,32.39L195.94,32.39L195.94,25.83L177.89,25.83L177.89,19.75Z"/><path class="logo-type" d="M202.08,0.89L202.08,32.39L226.77,32.39L226.77,25.83L208.72,25.83L208.72,0.89Z"/><path class="logo-type" d="M171.24,1.02L171.24,7.54L193.59,7.54L196.94,1.02Z"/><path class="logo-type" d="M71.13,32.39L71.12,0.00L55.82,15.61L40.52,-0.00L40.51,32.39L47.12,32.39L47.12,15.68L55.82,24.48L64.53,15.68L64.53,32.39Z"/><path class="logo-type" d="M36.13,32.39L28.76,15.45L21.12,15.45L28.49,32.39Z"/></svg></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about" class="ko">회사소개</a><a href="#about" class="en">About</a>
+      <a href="#products" class="ko">제품</a><a href="#products" class="en">Products</a>
+      <a href="#application" class="ko">적용분야</a><a href="#application" class="en">Applications</a>
+      <a href="#facility" class="ko">제조설비</a><a href="#facility" class="en">Facility</a>
+      <a href="#news" class="ko">뉴스</a><a href="#news" class="en">News</a>
+      <a href="#contact" class="ko">문의</a><a href="#contact" class="en">Contact</a>
+    </div>
+    <div class="nav-right">
+      <button class="lang-btn" id="langBtn" type="button">EN</button>
+      <a href="#contact" class="btn-line ko ix">제품 문의</a><a href="#contact" class="btn-line en ix">Contact Us</a>
+      <button class="hamburger" id="hamburger" type="button" aria-label="메뉴"><span></span><span></span><span></span></button>
+    </div>
   </div>
-  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
 </nav>
 
 <!-- HERO -->
-<section id="home">
-  <div class="hero-media-wrap">
-    <video id="hero-video" src="./images/hero-video.mp4" poster="./images/hero-poster.webp" autoplay muted playsinline style="width:100%;height:100%;object-fit:cover;filter:brightness(1.2);opacity:1;transition:opacity 1.8s;position:absolute;inset:0"></video>
+<section class="hero" id="home">
+  <div class="hero-media">
+    <video id="hero-video" src="./images/hero-video.mp4" poster="./images/hero-poster.webp" autoplay muted playsinline></video>
     <div class="hero-slide" style="background-image:url('./images/hero-1.webp')"></div>
     <div class="hero-slide" style="background-image:url('./images/hero-2.webp')"></div>
     <div class="hero-slide" style="background-image:url('./images/hero-3.webp')"></div>
     <div class="hero-slide" style="background-image:url('./images/hero-4.webp')"></div>
     <div class="hero-slide" style="background-image:url('./images/hero-5.webp')"></div>
   </div>
-  <div class="hero-overlay"></div>
-  <div class="hero-mesh"></div>
-  <div class="hero-grid-lines"></div>
-  <div class="hero-inner">
-    <div class="hero-eyebrow ko">초극박 STS 정밀 소재 전문 기업</div>
-    <div class="hero-eyebrow en">Ultra-Precision STS Specialist</div>
-    <h1 class="hero-title ko">초극박 STS,<br><span class="grad">차세대 리더</span></h1>
-    <h1 class="hero-title en">Ultra-Thin STS,<br><span class="grad">Next Generation</span></h1>
-    <p class="hero-motto">Better is not enough, Be Different</p>
-    <p class="hero-sub ko">국내 최초·유일의 5미크론(0.005mm) 초정밀 압연기를 보유한 에이엠스틸.<br>자동차·2차전지·스마트폰 등 첨단 산업에 최고 품질의 정밀 STS 소재를 공급합니다.</p>
-    <p class="hero-sub en">Korea's first & only 5μm rolling mill. Supplying precision STS to EV batteries, smartphones, and advanced manufacturing.</p>
-    <div class="hero-btns">
-      <a href="#products" class="btn-primary ko">제품 보기</a>
-      <a href="#products" class="btn-primary en">View Products</a>
-      <a href="#contact" class="btn-outline ko">제품 문의</a>
-      <a href="#contact" class="btn-outline en">Contact Us</a>
+
+  <div class="hero-body wrap">
+    <div class="eyebrow">Ultra-thin stainless steel strip</div>
+    <h1 class="ko">가장 얇은 스테인리스를,<br><em>가장 정밀하게.</em></h1>
+    <h1 class="en">The thinnest stainless steel,<br><em>rolled with precision.</em></h1>
+    <p class="hero-lead ko">국내 최초·유일의 5미크론(0.005mm) 초정밀 압연기를 보유한 에이엠스틸. 자동차·2차전지·스마트폰 등 첨단 산업에 정밀 STS 소재를 공급합니다.</p>
+    <p class="hero-lead en">Korea's first &amp; only 5μm rolling mill. Supplying precision STS to EV batteries, smartphones, and advanced manufacturing.</p>
+    <div class="hero-cta">
+      <a href="#products" class="btn-solid ko ix">제품 보기 <span class="arr">→</span></a>
+      <a href="#products" class="btn-solid en ix">View Products <span class="arr">→</span></a>
+      <a href="#facility" class="link-arr ko ix">제조설비 둘러보기 <span class="arr">→</span></a>
+      <a href="#facility" class="link-arr en ix">Explore Facility <span class="arr">→</span></a>
     </div>
+
     <div class="hero-stats">
-      <div class="stat"><div class="stat-n">5<sup>μm</sup></div><div class="stat-l ko">국내 최초 압연</div><div class="stat-l en">Korea's First</div></div>
-      <div class="stat"><div class="stat-n">94<sup>%</sup></div><div class="stat-l ko">매출 CAGR</div><div class="stat-l en">Revenue CAGR</div></div>
-      <div class="stat"><div class="stat-n">ISO</div><div class="stat-l">9001 · 14001</div></div>
-      <div class="stat"><div class="stat-n">200<sup>+</sup></div><div class="stat-l ko">수요 기업</div><div class="stat-l en">Partners</div></div>
+      <div class="hstat"><div class="hstat-n">5<small>μm</small></div><div class="hstat-l ko">국내 최초 압연 두께</div><div class="hstat-l en">Korea's First</div></div>
+      <div class="hstat"><div class="hstat-n">94<small>%</small></div><div class="hstat-l ko">매출 연평균 성장률</div><div class="hstat-l en">Revenue CAGR</div></div>
+      <div class="hstat"><div class="hstat-n">ISO</div><div class="hstat-l ko">9001 · 14001 인증</div><div class="hstat-l en">9001 · 14001 Certified</div></div>
+      <div class="hstat"><div class="hstat-n">200<small>+</small></div><div class="hstat-l ko">수요 기업</div><div class="hstat-l en">Partners</div></div>
     </div>
   </div>
-  <div class="hero-scroll"><div class="hero-scroll-line"></div><span>SCROLL</span></div>
 </section>
 
-<!-- ABOUT -->
-<section id="about">
-<div class="si">
-  <div class="about-grid">
-    <div>
-      <div class="stag ko">회사 소개</div>
-      <div class="stag en">About Us</div>
-      <h2 class="stitle ko">변화를 주도하는<br>젊은 철강 스타트업</h2>
-      <h2 class="stitle en">Young Steel Startup<br>Leading Change</h2>
-      <p class="sdesc ko">에이엠스틸㈜은 2021년 설립된 초극박 STS 정밀 소재 전문 기업입니다. 자체 구축한 첨단 설비와 자체 엔지니어링 역량으로 국내 최소 두께 0.005mm 압연이 가능하며, 비교 불가의 원가 경쟁력으로 고객 가치를 최우선합니다.</p>
-      <p class="sdesc en">Founded in 2021, AMSTEEL specializes in ultra-thin STS precision materials. In-house engineering delivers Korea's thinnest 0.005mm rolling with unmatched cost competitiveness.</p>
-      <div class="cert-row">
-        <span class="cert">ISO 9001</span>
-        <span class="cert">ISO 14001</span>
-        <span class="cert ko">벤처기업 인증</span>
-        <span class="cert en">Venture Cert.</span>
-        <span class="cert ko">우수특허 대상</span>
-        <span class="cert en">Outstanding Patent</span>
-        <span class="cert">Series B</span>
-      </div>
-      <!-- 인증서 4개 한 줄 -->
-      <div class="cert-grid">
-        <div class="cert-card" onclick="openCert('iso-9001')">
-          <img id="img-iso9001" src="./images/iso-9001-ko.jpg" alt="ISO 9001" width="752" height="1066" loading="lazy" decoding="async">
-          <div class="cert-card-label">ISO 9001</div>
-        </div>
-        <div class="cert-card" onclick="openCert('iso-14001')">
-          <img id="img-iso14001" src="./images/iso-14001-ko.jpg" alt="ISO 14001" width="747" height="1065" loading="lazy" decoding="async">
-          <div class="cert-card-label">ISO 14001</div>
-        </div>
-        <div class="cert-card" onclick="openCert('venture')">
-          <img src="./images/venture-cert.jpg" alt="벤처기업확인서" width="657" height="931" loading="lazy" decoding="async">
-          <div class="cert-card-label ko">벤처기업 인증</div>
-          <div class="cert-card-label en">Venture Cert.</div>
-        </div>
-        <div class="cert-card" onclick="openCert('patent')">
-          <img src="./images/patent-cert.jpg" alt="특허증" width="747" height="1057" loading="lazy" decoding="async">
-          <div class="cert-card-label ko">특허증</div>
-          <div class="cert-card-label en">Patent Cert.</div>
-        </div>
-      </div>
-    </div>
-    <div>
-      <div class="company-photo">
-        <img src="./images/factory.webp" alt="에이엠스틸 전경" width="1280" height="720" loading="lazy" decoding="async">
-        <div class="company-photo-label ko">에이엠스틸 사무동 · 공장동 | 경기도 안산시</div>
-        <div class="company-photo-label en">AMSTEEL Office & Factory | Ansan, Gyeonggi-do</div>
-      </div>
-      <div class="tl">
-        <div class="tl-item"><span class="tl-year">2021</span><span class="tl-ev ko"><strong>법인 설립</strong> · 자본금 증자 (1억→8억원)</span><span class="tl-ev en"><strong>Founded</strong> · Capital raised to ₩800M</span></div>
-        <div class="tl-item"><span class="tl-year">2022</span><span class="tl-ev ko"><strong>공장동 완공</strong> · 20단 압연 설비 2기 구축</span><span class="tl-ev en"><strong>Factory completed</strong> · 20-roll mill ×2</span></div>
-        <div class="tl-item"><span class="tl-year">2023</span><span class="tl-ev ko"><strong>ISO 9001 / 14001</strong> 인증 취득</span><span class="tl-ev en"><strong>ISO 9001 / 14001</strong> Certified</span></div>
-        <div class="tl-item"><span class="tl-year">2024</span><span class="tl-ev ko"><strong>Series A 투자 유치</strong> · BAL 완공 · 벤처기업 인증 · <strong>우수특허 대상</strong></span><span class="tl-ev en"><strong>Series A</strong> · BAL completed · <strong>Outstanding Patent Award</strong></span></div>
-        <div class="tl-item"><span class="tl-year">2025</span><span class="tl-ev ko"><strong>Series B 투자 유치</strong> (코오롱·BNK·골든오크벤처스)</span><span class="tl-ev en"><strong>Series B</strong> (Kolon · BNK · Golden Oak)</span></div>
-        <div class="tl-item"><span class="tl-year">2026</span><span class="tl-ev ko"><strong>DGL 탈지 라인 구축 완료</strong></span><span class="tl-ev en"><strong>DGL De-Greasing Line completed</strong></span></div>
-      </div>
-    </div>
-  </div>
-</div>
-</section>
-
-<!-- PRODUCTS -->
-<section id="products">
-<div class="si">
-  <div class="prod-header">
-    <div>
-      <div class="stag ko">제품 소개</div>
-      <div class="stag en">Products</div>
-      <h2 class="stitle ko">초정밀 STS 압연 제품군</h2>
-      <h2 class="stitle en">Ultra-Precision STS Products</h2>
-    </div>
-    <p style="font-size:13px;color:var(--muted)" class="ko">KS · JIS · EN · ASTM 전규격 생산</p>
-    <p style="font-size:13px;color:var(--muted)" class="en">KS · JIS · EN · ASTM all standards</p>
-  </div>
-  <div class="prod-grid">
-    <div class="pcard">
-      <div class="pimg"><img src="./images/product-ultra.jpg" alt="STS 초극박 정밀재" width="170" height="158" loading="lazy" decoding="async"></div>
-      <div class="pbody">
-        <div class="ptag">🏆 Korea's First & Only</div>
-        <div class="pname ko">STS 초극박 정밀재</div>
-        <div class="pname en">Ultra-Thin Precision STS</div>
-        <div class="pdesc ko">국내 최초 5미크론(0.005mm) 압연기로 생산. 2차전지 CID, 폴더블 힌지, 반도체 소재 등 최첨단 산업 적용.</div>
-        <div class="pdesc en">Korea's first 5μm mill. For EV battery CID, foldable hinges, semiconductor materials.</div>
-        <div class="pspecs"><span class="ps">0.005~0.1t</span><span class="ps">304/316L/301</span><span class="ps">폭 250~350mm</span><span class="ps">BA/CSP</span></div>
-        <div class="papp ko"><strong>적용:</strong> 2차 전지 소재 · 연료전지 분리판 · Foldable Hinge · 스마트폰</div>
-        <div class="papp en"><strong>Applications:</strong> Secondary Battery Materials · Fuel Cell · Foldable Hinge · Smartphone</div>
-      </div>
-    </div>
-    <div class="pcard">
-      <div class="pimg"><img src="./images/product-coil.jpg" alt="STS 정밀재 코일" width="135" height="141" loading="lazy" decoding="async"></div>
-      <div class="pbody">
-        <div class="ptag">Flagship Product</div>
-        <div class="pname ko">STS 정밀재 코일 / 판재</div>
-        <div class="pname en">Precision STS Coil / Sheet</div>
-        <div class="pdesc ko">0.1~0.3t 정밀재. Vapor Chamber, 자동차 가스켓, Bellows, 주사침 등 정밀 산업 소재로 공급.</div>
-        <div class="pdesc en">0.1–0.3t for Vapor Chamber, auto gaskets, Bellows, hypodermic needles.</div>
-        <div class="pspecs"><span class="ps">0.1~0.3t</span><span class="ps">304/316L/321</span><span class="ps">BA/2B</span><span class="ps">CSP 전규격</span></div>
-        <div class="papp ko"><strong>적용:</strong> Vapor Chamber · 자동차 가스켓 · 주사침 · 프린터 부품</div>
-        <div class="papp en"><strong>Applications:</strong> Vapor Chamber · Auto Gasket · Needle · Printer Parts</div>
-      </div>
-    </div>
-    <div class="pcard">
-      <div class="pimg"><img src="./images/product-standard.jpg" alt="STS 일반재" width="119" height="114" loading="lazy" decoding="async"></div>
-      <div class="pbody">
-        <div class="ptag">Wide Range</div>
-        <div class="pname ko">STS 일반재 / 판재</div>
-        <div class="pname en">Standard STS Sheet / Coil</div>
-        <div class="pdesc ko">0.3~1.5t 일반재. 클램프 밴드, 배터리케이스, 안경테, 믹서기 칼날 등 다양한 생활·산업용 소재.</div>
-        <div class="pdesc en">0.3–1.5t for clamp bands, battery cases, eyeglass frames, industrial uses.</div>
-        <div class="pspecs"><span class="ps">0.3~1.5t</span><span class="ps">304/430/301</span><span class="ps">BA/2B/CSP</span><span class="ps">내경 150~508mm</span></div>
-        <div class="papp ko"><strong>적용:</strong> Clamp Band · 배터리케이스 · 안경테 · 샤워기줄 · 메탈카드</div>
-        <div class="papp en"><strong>Applications:</strong> Clamp Band · Battery Case · Eyeglass Frame · Metal Card</div>
-      </div>
-    </div>
-  </div>
-  <!-- 제조 가능 범위 -->
-  <div class="spec-box">
-    <div class="spec-box-header">
+<!-- 01 ABOUT -->
+<section class="sec sec-white" id="about">
+  <div class="wrap">
+    <div class="sec-head">
       <div>
-        <h3 class="ko">제조 가능 범위</h3>
-        <h3 class="en">Manufacturing Scope</h3>
-        <p class="ko">두께 공차: 공칭 5%내 보증 (Aiming 1~3%) · 폭 공차: ±0.01mm (Aiming ±0.005mm) · 조도: Ra 0.005~0.8μm</p>
-        <p class="en">Thickness tol.: within 5% · Width tol.: ±0.01mm · Roughness: Ra 0.005~0.8μm</p>
+        <div class="sec-label"><span>01</span> About</div>
+        <h2 class="ko">변화를 주도하는<br>젊은 철강 스타트업.</h2>
+        <h2 class="en">A young steel startup<br>leading change.</h2>
       </div>
-      <button class="spec-btn" onclick="openSpecChart()">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
-        <span class="ko">제조 가능 범위 알아보기</span>
-        <span class="en">View Manufacturing Range</span>
-      </button>
+      <div class="sec-desc">
+        <p class="ko">에이엠스틸㈜은 2021년 설립된 초극박 STS 정밀 소재 전문 기업입니다. 자체 구축한 첨단 설비와 엔지니어링 역량으로 국내 최소 두께 0.005mm 압연이 가능하며, 비교 불가의 원가 경쟁력으로 고객 가치를 최우선합니다.</p>
+        <p class="en">Founded in 2021, AMSTEEL specializes in ultra-thin STS precision materials. In-house engineering delivers Korea's thinnest 0.005mm rolling with unmatched cost competitiveness.</p>
+      </div>
     </div>
-    <div style="overflow-x:auto">
-      <table>
-        <thead><tr>
-          <th class="ko">구분</th><th class="en">Grade</th>
-          <th>두께 범위 / Thickness</th>
-          <th>폭 범위 / Width</th>
-          <th>주요 강종 / Steel Grade</th>
-        </tr></thead>
-        <tbody>
-          <tr>
-            <td style="color:var(--blue)" class="ko">초극박 정밀재</td>
-            <td style="color:var(--blue)" class="en">Ultra-Thin</td>
-            <td>0.005~0.1mm</td><td>250~350mm</td><td>304 / 316L / 301</td>
-          </tr>
-          <tr>
-            <td class="ko">정밀재</td><td class="en">Precision</td>
-            <td>0.1~0.3mm</td><td>100~350mm</td><td>304 / 316L / 321 / 301</td>
-          </tr>
-          <tr>
-            <td class="ko">일반재</td><td class="en">Standard</td>
-            <td>0.3~1.5mm</td><td>100~350mm</td><td>304 / 430 / 301 / 316L</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</div>
-</section>
 
-<!-- APPLICATION -->
-<section id="application">
-<div class="si">
-  <div class="stag ko">적용 분야</div>
-  <div class="stag en">Applications</div>
-  <h2 class="stitle ko">다양한 첨단 산업에 공급</h2>
-  <h2 class="stitle en">Serving Advanced Industries</h2>
-  <p class="sdesc ko">자동차·2차전지·IoT·정보통신 기기 등 STS 소재 사업 영역 전반.</p>
-  <p class="sdesc en">Automotive, EV batteries, IoT, ICT components and beyond.</p>
-  <div class="app-grid">
-    <div class="acard">
-      <div class="acard-img"><img src="./images/app-battery.webp" alt="2차전지 ESS" width="1280" height="1280" loading="lazy" decoding="async"><div class="acard-img-overlay"></div></div>
-      <div class="acard-body">
-        <div class="acard-label"><span class="acard-dot"></span><div class="aname ko">2차전지 / ESS</div><div class="aname en">Battery / ESS</div></div>
-        <div class="aproducts ko">원통형 배터리 · 배터리케이스 · 연료전지 분리판<br>배터리셀 파우치 · EV 경량화 소재</div>
-        <div class="aproducts en">Cylindrical Battery · Battery Case · Fuel Cell Separator<br>Battery Cell Pouch · EV Lightweight Materials</div>
-      </div>
-    </div>
-    <div class="acard">
-      <div class="acard-img"><img src="./images/app-mobile.webp" alt="모바일 전자" width="1280" height="698" loading="lazy" decoding="async"><div class="acard-img-overlay"></div></div>
-      <div class="acard-body">
-        <div class="acard-label"><span class="acard-dot"></span><div class="aname ko">모바일 / 전자</div><div class="aname en">Mobile / Electronics</div></div>
-        <div class="aproducts ko">스마트폰 내장재 · Vapor Chamber · Foldable Display Hinge<br>프린터 부품 · IoT 기기 소재</div>
-        <div class="aproducts en">Smartphone Components · Vapor Chamber · Foldable Hinge<br>Printer Parts · IoT Device Materials</div>
-      </div>
-    </div>
-    <div class="acard">
-      <div class="acard-img"><img src="./images/app-auto.webp" alt="자동차 EV" width="1280" height="698" loading="lazy" decoding="async"><div class="acard-img-overlay"></div></div>
-      <div class="acard-body">
-        <div class="acard-label"><span class="acard-dot"></span><div class="aname ko">자동차 / EV</div><div class="aname en">Automotive / EV</div></div>
-        <div class="aproducts ko">자동차 가스켓 · Bellows · EGR Cooler<br>ABS Sol V/V · 브레이크패드 스프링</div>
-        <div class="aproducts en">Auto Gasket · Bellows · EGR Cooler<br>ABS Sol V/V · Brake Pad Spring</div>
-      </div>
-    </div>
-    <div class="acard">
-      <div class="acard-img"><img src="./images/app-industry.webp" alt="산업용" width="1280" height="698" loading="lazy" decoding="async"><div class="acard-img-overlay"></div></div>
-      <div class="acard-body">
-        <div class="acard-label"><span class="acard-dot"></span><div class="aname ko">산업용</div><div class="aname en">Industrial</div></div>
-        <div class="aproducts ko">화학정제필터 · OPGW · 주름관 · 샤워기줄<br>메탈카드 · 안경테 · 주사침 · 믹서기 칼날</div>
-        <div class="aproducts en">Chemical Filter · OPGW · Corrugated Tube<br>Metal Card · Eyeglass Frame · Hypodermic Needle</div>
-      </div>
-    </div>
-  </div>
-</div>
-</section>
-
-<!-- FACILITY -->
-<section id="facility">
-<div class="si">
-  <div class="stag stag-dark ko">제조 설비</div>
-  <div class="stag stag-dark en">Facility</div>
-  <h2 class="stitle stitle-w ko">국내 최초·최고의 제조 설비</h2>
-  <h2 class="stitle stitle-w en">Korea's First & Finest Facilities</h2>
-  <p class="sdesc sdesc-w ko">모든 설비를 자체 제작·설치·운영. 비교 불가의 원가 경쟁력과 최적 품질을 실현합니다.</p>
-  <p class="sdesc sdesc-w en">All facilities in-house built & operated — unmatched cost efficiency and optimal quality.</p>
-  <div class="fac-grid">
-    <div class="fcard">
-      <div class="fcard-photo"><img src="./images/sendzimir.webp" alt="초정밀 압연기" width="1280" height="720" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
-      <div class="fcard-body">
-        <span class="fbadge">🏆 국내 최초·유일</span>
-        <div class="fname ko">초정밀 압연기 (5μm)</div>
-        <div class="fname en">5μm Ultra-Precision Rolling Mill</div>
-        <div class="fspec ko">Sendzimir Japan 제 · 최소 두께 <strong>0.005mm</strong><br>폭 250~350mm · 클린룸 운영</div>
-        <div class="fspec en">Sendzimir Japan · Min. <strong>0.005mm</strong><br>Width 250~350mm · Clean room</div>
-      </div>
-    </div>
-    <div class="fcard">
-      <div class="fcard-photo"><img src="./images/sendzimir2.webp" alt="정밀 압연기" width="1280" height="720" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
-      <div class="fcard-body">
-        <span class="fbadge">특허 등록 '24.10</span>
-        <div class="fname ko">정밀 압연기 (30μm)</div>
-        <div class="fname en">30μm Precision Rolling Mill</div>
-        <div class="fspec ko">Sendzimir Japan 제 · 최소 두께 <strong>0.030mm</strong><br>국내 최초 <strong>레이저 AGS</strong> 두께 측정 시스템<br>특허 등록 완료 ('24.10) · Pitch 오차 최소화</div>
-        <div class="fspec en">Sendzimir Japan · Min. <strong>0.030mm</strong><br>Korea's first <strong>Laser AGS</strong> thickness gauge<br>Patent registered ('24.10)</div>
-      </div>
-    </div>
-    <div class="fcard">
-      <div class="fcard-photo"><img src="./images/bal-line.webp" alt="BAL 라인" width="1280" height="720" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
-      <div class="fcard-body">
-        <span class="fbadge">자체 제작 · '24.9 완공</span>
-        <div class="fname ko">광휘소둔 열처리 라인 (BAL)</div>
-        <div class="fname en">Bright Annealing Line (BAL)</div>
-        <div class="fspec ko">자체 제작 → <strong>국내 최저 원가</strong> (신품의 30%)<br>수소가스 발생기 연계 · 에너지 50% 절감<br>1,100°C 열처리 · 친환경 제조</div>
-        <div class="fspec en">In-house built → <strong>lowest COGS</strong> (30% of new)<br>H₂ gas · 50% energy saving · 1,100°C</div>
-      </div>
-    </div>
-    <div class="fcard">
-      <div class="fcard-photo"><img src="./images/tll-line.webp" alt="TLL 라인" width="1280" height="720" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
-      <div class="fcard-body">
-        <span class="fbadge">품질 보증</span>
-        <div class="fname ko">형상교정 라인 (TLL)</div>
-        <div class="fname en">Tension Levelling Line (TLL)</div>
-        <div class="fspec ko">Tension Levelling 공정으로 <strong>평탄도 보증</strong><br>클린룸 (먼지 방지 공기정화 시스템)<br>정밀재 최종 품질 확보</div>
-        <div class="fspec en"><strong>Flatness guaranteed</strong> via Tension Levelling<br>Clean room · Final quality assurance</div>
-      </div>
-    </div>
-    <div class="fcard">
-      <div class="fcard-photo"><img src="./images/h2-gen.webp" alt="수소가스 발생기" width="1280" height="720" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
-      <div class="fcard-body">
-        <span class="fbadge">업계 최초 도입</span>
-        <div class="fname ko">수소가스 발생기</div>
-        <div class="fname en">Hydrogen Gas Generator</div>
-        <div class="fspec ko">수전해 방식 <strong>수소가스 자체 발생</strong><br>외생변수에 영향받지 않는 안정적 유틸리티<br>업계 최초 도입 · 친환경 · 안전성 확보</div>
-        <div class="fspec en">Electrolysis-based <strong>H₂ self-generation</strong><br>Stable utility · Industry-first · Eco-friendly</div>
-      </div>
-    </div>
-    <div class="fcard">
-      <div class="fcard-photo"><img src="./images/dgl-line.webp" alt="DGL 탈지 라인" width="1280" height="580" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
-      <div class="fcard-body">
-        <span class="fbadge">'26.1 완공</span>
-        <div class="fname ko">고청정 탈지 라인 (DGL)</div>
-        <div class="fname en">High-Purity De-Greasing Line (DGL)</div>
-        <div class="fspec ko">고청정 탈지라인(DGL) 완공 <strong>'26.1</strong><br>의료·반도체급 <strong>표면 청결 기준</strong> 충족<br>최고 수준의 표면 품질 보장</div>
-        <div class="fspec en">DGL completed <strong>'26.1</strong><br>Meets <strong>medical & semiconductor-grade</strong> cleanliness</div>
-      </div>
-    </div>
-  </div>
-  <!-- Production Flow -->
-  <div class="fac-flow">
-    <div class="flow-title">Production Flow — Raw Material to Delivery</div>
-    <div class="flow-steps">
-      <div class="fstep">
-        <div class="fstep-icon"><svg viewBox="0 0 32 32" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="24" height="16" rx="3"/><circle cx="10" cy="18" r="4"/><circle cx="22" cy="18" r="4"/><path d="M6 10V7a2 2 0 012-2h16a2 2 0 012 2v3"/></svg></div>
-        <div class="fstep-label ko">원자재 입고</div><div class="fstep-label en">Raw Material</div>
-        <div class="fstep-sub">INCOMING</div>
-      </div>
-      <div class="farrow"><svg viewBox="0 0 28 28" fill="none"><path d="M4 14h16M14 6l8 8-8 8" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="fstep">
-        <div class="fstep-icon"><svg viewBox="0 0 32 32" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"><rect x="2" y="13" width="28" height="6" rx="3"/><circle cx="8" cy="16" r="5"/><circle cx="16" cy="16" r="5"/><circle cx="24" cy="16" r="5"/><path d="M4 10V6M28 10V6"/></svg></div>
-        <div class="fstep-label ko">냉간 압연</div><div class="fstep-label en">Cold Rolling</div>
-        <div class="fstep-sub">ZRM</div>
-      </div>
-      <div class="farrow"><svg viewBox="0 0 28 28" fill="none"><path d="M4 14h16M14 6l8 8-8 8" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="fstep">
-        <div class="fstep-icon"><svg viewBox="0 0 32 32" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"><rect x="4" y="18" width="24" height="10" rx="3"/><path d="M10 18V14a6 6 0 0112 0v4"/><line x1="16" y1="21" x2="16" y2="25"/></svg></div>
-        <div class="fstep-label ko">광휘소둔</div><div class="fstep-label en">Bright Annealing</div>
-        <div class="fstep-sub">BAL</div>
-      </div>
-      <div class="farrow"><svg viewBox="0 0 28 28" fill="none"><path d="M4 14h16M14 6l8 8-8 8" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="fstep">
-        <div class="fstep-icon"><svg viewBox="0 0 32 32" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"><path d="M4 16h24"/><path d="M4 11c4-3 8 3 12 0s8-3 12 0"/><path d="M4 21c4 3 8-3 12 0s8 3 12 0"/></svg></div>
-        <div class="fstep-label ko">형상 교정</div><div class="fstep-label en">Tension Levelling</div>
-        <div class="fstep-sub">TLL</div>
-      </div>
-      <div class="farrow"><svg viewBox="0 0 28 28" fill="none"><path d="M4 14h16M14 6l8 8-8 8" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="fstep">
-        <div class="fstep-icon"><svg viewBox="0 0 32 32" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"><rect x="6" y="8" width="20" height="18" rx="3"/><path d="M10 16h12M10 12h12M10 20h8"/><path d="M14 4v4M18 4v4"/></svg></div>
-        <div class="fstep-label ko">탈지 처리</div><div class="fstep-label en">De-Greasing</div>
-        <div class="fstep-sub">DGL</div>
-      </div>
-      <div class="farrow"><svg viewBox="0 0 28 28" fill="none"><path d="M4 14h16M14 6l8 8-8 8" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="fstep">
-        <div class="fstep-icon"><svg viewBox="0 0 32 32" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16l6 6L26 8"/><circle cx="16" cy="16" r="12"/></svg></div>
-        <div class="fstep-label ko">품질 검사</div><div class="fstep-label en">Quality Check</div>
-        <div class="fstep-sub">QC/QA</div>
-      </div>
-      <div class="farrow"><svg viewBox="0 0 28 28" fill="none"><path d="M4 14h16M14 6l8 8-8 8" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="fstep">
-        <div class="fstep-icon"><svg viewBox="0 0 32 32" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"><rect x="4" y="10" width="18" height="16" rx="3"/><path d="M22 14l6-2v12l-6-2"/><path d="M10 6v4M14 6v4"/><path d="M8 18h8"/></svg></div>
-        <div class="fstep-label ko">자동포장 · 출하</div><div class="fstep-label en">Pack & Ship</div>
-        <div class="fstep-sub">DELIVERY</div>
-      </div>
-    </div>
-  </div>
-</div>
-</section>
-
-<!-- NEWS -->
-<section id="news">
-<div class="si">
-  <div class="stag ko">뉴스 / 공지</div>
-  <div class="stag en">News & Notice</div>
-  <h2 class="stitle ko">최신 소식</h2>
-  <h2 class="stitle en">Latest News</h2>
-  <div class="news-grid">
-    <div class="ncard"><div class="ntop"></div><div class="nbody">
-      <div class="nmeta"><span class="nbadge b-invest ko">투자유치</span><span class="nbadge b-invest en">Investment</span><span class="ndate">2025.07</span></div>
-      <div class="ntitle ko">시리즈B 투자 유치 성공 — 코오롱인베스트먼트·BNK투자증권·골든오크벤처스</div>
-      <div class="ntitle en">Series B Secured — Kolon Investment, BNK Securities, Golden Oak Ventures</div>
-      <div class="nprev ko">에이엠스틸이 시리즈B 투자 유치에 성공하며 초극박 STS 시장 선도를 위한 설비 확장과 글로벌 진출에 박차를 가합니다.</div>
-      <div class="nprev en">AMSTEEL secured Series B to accelerate facility expansion and global entry in ultra-thin STS.</div>
-    </div></div>
-    <div class="ncard"><div class="ntop"></div><div class="nbody">
-      <div class="nmeta"><span class="nbadge b-patent ko">특허/수상</span><span class="nbadge b-patent en">Patent</span><span class="ndate">2024.10</span></div>
-      <div class="ntitle ko">Laser AGS 온라인 두께 측정 시스템 특허 등록 — 우수특허 대상 수상</div>
-      <div class="ntitle en">Laser AGS Patent Registered — Outstanding Patent Award</div>
-      <div class="nprev ko">국내 최초 압연기 적용 레이저 두께 측정 시스템 특허 등록 완료. 정밀 강판 프린팅 Pitch 오차 최소화로 제품 경쟁력을 높였습니다.</div>
-      <div class="nprev en">Korea's first Laser AGS for rolling mills minimizes pitch error in precision steel printing.</div>
-    </div></div>
-    <div class="ncard"><div class="ntop"></div><div class="nbody">
-      <div class="nmeta"><span class="nbadge b-fac ko">설비완공</span><span class="nbadge b-fac en">Facility</span><span class="ndate">2024.09</span></div>
-      <div class="ntitle ko">광휘소둔 열처리 라인(BAL) 완공 — 업계 최초 수소가스 발생기 도입</div>
-      <div class="ntitle en">BAL Completed — Industry's First H₂ Gas Generator</div>
-      <div class="nprev ko">자체 제작 BAL 라인 완공. 업계 최초 수소가스 발생기로 에너지 50% 절감, 친환경 제조를 실현합니다.</div>
-      <div class="nprev en">Self-built BAL with H₂ generator — 50% energy savings, eco-friendly manufacturing.</div>
-    </div></div>
-  </div>
-</div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-<div class="si">
-  <div class="stag ko">문의 / 연락처</div>
-  <div class="stag en">Contact</div>
-  <h2 class="stitle ko">언제든지 문의하세요</h2>
-  <h2 class="stitle en">Get In Touch</h2>
-  <div class="contact-grid">
-    <div>
-      <div class="cinfo">
-        <div class="citem"><div class="cicon">📍</div><div>
-          <div class="clabel">Address</div>
-          <div class="cval ko">경기도 안산시 단원구 산단로 35번길 82<br><span style="font-size:13px;color:var(--muted);font-weight:400">(목내동 405-5) · 우편번호 15610</span></div>
-          <div class="cval en">82, Sandan-ro 35beon-gil, Danwon-gu<br>Ansan-si, Gyeonggi-do 15610</div>
-        </div></div>
-        <div class="citem"><div class="cicon">📞</div><div>
-          <div class="clabel">Tel / Fax</div>
-          <div class="cval">031-493-4880 <span style="font-size:13px;color:var(--muted);font-weight:400">/ FAX 031-493-4882</span></div>
-        </div></div>
-        <div class="citem"><div class="cicon">👤</div><div>
-          <div class="clabel">Sales</div>
-          <div class="cval ko">조성철 영업팀장 · 010-2015-2846</div>
-          <div class="cval en">Sales Manager Cho · 010-2015-2846</div>
-        </div></div>
-        <div class="citem"><div class="cicon">✉️</div><div>
-          <div class="clabel">Email</div>
-          <div class="cval">sccho@amsteel.co.kr</div>
-        </div></div>
-        <div class="citem"><div class="cicon">🕐</div><div>
-          <div class="clabel">Hours</div>
-          <div class="cval ko">월–금 08:00 ~ 17:00</div>
-          <div class="cval en">Mon–Fri 08:00–17:00 KST</div>
-        </div></div>
-      </div>
-      <a class="map-link" href="https://map.naver.com/v5/search/경기도 안산시 단원구 산단로 35번길 82" target="_blank" rel="noopener">
-        <div class="map-box">
-          <svg viewBox="0 0 480 250" width="100%" height="250">
-            <rect width="480" height="250" fill="#e8edf5"/>
-            <line x1="0" y1="125" x2="480" y2="125" stroke="#c8d0dc" stroke-width="18"/>
-            <line x1="240" y1="0" x2="240" y2="250" stroke="#c8d0dc" stroke-width="10"/>
-            <line x1="0" y1="78" x2="480" y2="78" stroke="#d4dae3" stroke-width="5"/>
-            <line x1="0" y1="172" x2="480" y2="172" stroke="#d4dae3" stroke-width="5"/>
-            <line x1="140" y1="0" x2="140" y2="250" stroke="#d4dae3" stroke-width="4"/>
-            <line x1="340" y1="0" x2="340" y2="250" stroke="#d4dae3" stroke-width="4"/>
-            <rect x="90" y="88" width="210" height="78" rx="4" fill="rgba(26,86,219,.05)" stroke="rgba(26,86,219,.12)" stroke-width="1"/>
-            <text x="195" y="126" font-size="9" fill="rgba(26,86,219,.35)" text-anchor="middle" font-family="sans-serif">시화 산업단지</text>
-            <circle cx="240" cy="125" r="22" fill="rgba(26,86,219,.12)"/>
-            <circle cx="240" cy="125" r="14" fill="#1a56db" opacity=".92"/>
-            <circle cx="240" cy="125" r="5.5" fill="#fff"/>
-            <circle cx="240" cy="148" r="5" fill="rgba(26,86,219,.22)"/>
-            <rect x="120" y="157" width="240" height="28" rx="6" fill="#fff" opacity=".95"/>
-            <text x="240" y="176" font-size="12" fill="#1a56db" text-anchor="middle" font-family="sans-serif" font-weight="800">에이엠스틸 (AMSTEEL)</text>
-            <rect x="420" y="12" width="50" height="22" rx="4" fill="#03C75A" opacity=".85"/>
-            <text x="445" y="26" font-size="10" fill="white" text-anchor="middle" font-family="sans-serif" font-weight="700">N지도</text>
-          </svg>
-          <div class="map-hover-label">
-            <div class="map-hover-text ko">🗺 네이버 지도로 보기 →</div>
-            <div class="map-hover-text en">🗺 Open in Naver Maps →</div>
-          </div>
+    <div class="about-grid">
+      <figure class="about-photo">
+        <img src="./images/factory.webp" alt="에이엠스틸 사무동·공장동 전경" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption><span class="ko">사무동 · 공장동</span><span class="en">Office &amp; Factory</span><span class="mono">ANSAN, GYEONGGI</span></figcaption>
+      </figure>
+      <div>
+        <dl class="facts">
+          <div><dt class="ko">설립</dt><dt class="en">Founded</dt><dd>2021</dd></div>
+          <div><dt class="ko">최소 압연 두께</dt><dt class="en">Min. thickness</dt><dd>0.005<small>mm</small></dd></div>
+          <div><dt class="ko">투자 단계</dt><dt class="en">Funding</dt><dd>Series B</dd></div>
+          <div><dt class="ko">매출 연평균 성장률</dt><dt class="en">Revenue CAGR</dt><dd>94<small>%</small></dd></div>
+        </dl>
+        <div class="certs">
+          <figure class="cert" onclick="openCert('iso-9001')"><img id="img-iso9001" src="./images/iso-9001-ko.jpg" alt="ISO 9001" width="752" height="1066" loading="lazy" decoding="async"><figcaption>ISO 9001</figcaption></figure>
+          <figure class="cert" onclick="openCert('iso-14001')"><img id="img-iso14001" src="./images/iso-14001-ko.jpg" alt="ISO 14001" width="747" height="1065" loading="lazy" decoding="async"><figcaption>ISO 14001</figcaption></figure>
+          <figure class="cert" onclick="openCert('venture')"><img src="./images/venture-cert.jpg" alt="벤처기업확인서" width="657" height="931" loading="lazy" decoding="async"><figcaption><span class="ko">벤처기업</span><span class="en">Venture Cert.</span></figcaption></figure>
+          <figure class="cert" onclick="openCert('patent')"><img src="./images/patent-cert.jpg" alt="특허증" width="747" height="1057" loading="lazy" decoding="async"><figcaption><span class="ko">특허증</span><span class="en">Patent</span></figcaption></figure>
         </div>
-      </a>
+      </div>
     </div>
-    <div>
-      <div class="cform">
-        <div class="cform-title ko">제품 및 거래 문의</div>
-        <div class="cform-title en">Product Inquiry</div>
-        <div class="frow">
-          <div class="fg"><label>Company</label><input type="text" id="f-company" placeholder="회사명"></div>
-          <div class="fg"><label>Name</label><input type="text" id="f-name" placeholder="담당자명"></div>
-        </div>
-        <div class="frow">
-          <div class="fg"><label>Phone</label><input type="text" id="f-phone" placeholder="010-0000-0000"></div>
-          <div class="fg"><label>Email</label><input type="email" id="f-email" placeholder="email@company.com"></div>
-        </div>
-        <div class="fg"><label>Product / Spec</label><input type="text" id="f-spec" placeholder="예: SUS304 BA, 0.1t × 250mm"></div>
-        <div class="fg"><label>Message</label><textarea id="f-msg" placeholder="문의 내용을 입력해 주세요..."></textarea></div>
+
+    <ol class="history">
+      <li><div class="y">2021</div><p class="ko">법인 설립<br>자본금 증자 (1억 → 8억원)</p><p class="en">Founded<br>Capital raised to ₩800M</p></li>
+      <li><div class="y">2022</div><p class="ko">공장동 완공<br>20단 압연 설비 2기 구축</p><p class="en">Factory completed<br>20-roll mill ×2</p></li>
+      <li><div class="y">2023</div><p class="ko">ISO 9001 · 14001<br>인증 취득</p><p class="en">ISO 9001 · 14001<br>Certified</p></li>
+      <li><div class="y">2024</div><p class="ko">Series A 투자 유치 · BAL 완공<br>벤처기업 인증 · 우수특허 대상</p><p class="en">Series A · BAL completed<br>Outstanding Patent Award</p></li>
+      <li><div class="y">2025</div><p class="ko">Series B 투자 유치<br>코오롱 · BNK · 골든오크벤처스</p><p class="en">Series B<br>Kolon · BNK · Golden Oak</p></li>
+      <li><div class="y">2026</div><p class="ko">DGL 탈지 라인<br>구축 완료</p><p class="en">DGL de-greasing line<br>completed</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 02 PRODUCTS -->
+<section class="sec" id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-label"><span>02</span> Products</div>
+        <h2 class="ko">0.005mm부터 1.5mm까지,<br>초정밀 STS 압연 제품군.</h2>
+        <h2 class="en">From 0.005mm to 1.5mm,<br>ultra-precision STS.</h2>
+      </div>
+      <div class="sec-desc">
+        <p class="ko">KS · JIS · EN · ASTM 전 규격으로 생산합니다. 두께 구간별로 세 가지 제품군을 운영합니다.</p>
+        <p class="en">Produced to KS · JIS · EN · ASTM standards, in three product lines by thickness.</p>
+      </div>
+    </div>
+
+    <article class="prod">
+      <span class="idx">01</span>
+      <div><span class="tag">Korea's First &amp; Only</span><h3 class="ko">STS 초극박 정밀재</h3><h3 class="en">Ultra-Thin Precision STS</h3>
+        <p class="prod-desc ko">국내 최초 5미크론 압연기로 생산. 2차전지 CID, 폴더블 힌지, 반도체 소재 등 최첨단 산업에 적용됩니다.</p>
+        <p class="prod-desc en">Made on Korea's first 5μm mill. For EV battery CID, foldable hinges and semiconductor materials.</p></div>
+      <div>
+        <div class="thk">0.005 – 0.1<small>t</small></div>
+        <div class="range"><i style="left:0;width:52.5%"></i></div>
+        <div class="range-axis"><span style="left:0">0.005</span><span style="left:52.5%">0.1</span><span style="left:71.8%">0.3</span><span style="left:100%">1.5 mm</span></div>
+      </div>
+      <dl>
+        <div><dt class="ko">강종</dt><dt class="en">Grade</dt><dd>304 · 316L · 301</dd></div>
+        <div><dt class="ko">폭</dt><dt class="en">Width</dt><dd>250 – 350 mm</dd></div>
+        <div><dt class="ko">표면</dt><dt class="en">Finish</dt><dd>BA · CSP</dd></div>
+        <div><dt class="ko">적용</dt><dt class="en">Use</dt><dd class="ko">2차전지 · 연료전지 분리판 · 폴더블 힌지 · 스마트폰</dd><dd class="en">Battery · Fuel Cell · Foldable Hinge · Smartphone</dd></div>
+      </dl>
+    </article>
+    <article class="prod">
+      <span class="idx">02</span>
+      <div><span class="tag">Flagship</span><h3 class="ko">STS 정밀재 코일 / 판재</h3><h3 class="en">Precision STS Coil / Sheet</h3>
+        <p class="prod-desc ko">Vapor Chamber, 자동차 가스켓, Bellows, 주사침 등 정밀 산업 소재로 공급합니다.</p>
+        <p class="prod-desc en">For Vapor Chambers, auto gaskets, Bellows and hypodermic needles.</p></div>
+      <div>
+        <div class="thk">0.1 – 0.3<small>t</small></div>
+        <div class="range"><i style="left:52.5%;width:19.3%"></i></div>
+        <div class="range-axis"><span style="left:0">0.005</span><span style="left:52.5%">0.1</span><span style="left:71.8%">0.3</span><span style="left:100%">1.5 mm</span></div>
+      </div>
+      <dl>
+        <div><dt class="ko">강종</dt><dt class="en">Grade</dt><dd>304 · 316L · 321 · 301</dd></div>
+        <div><dt class="ko">폭</dt><dt class="en">Width</dt><dd>100 – 350 mm</dd></div>
+        <div><dt class="ko">표면</dt><dt class="en">Finish</dt><dd>BA · 2B · CSP</dd></div>
+        <div><dt class="ko">적용</dt><dt class="en">Use</dt><dd class="ko">Vapor Chamber · 자동차 가스켓 · 주사침 · 프린터 부품</dd><dd class="en">Vapor Chamber · Auto Gasket · Needle · Printer Parts</dd></div>
+      </dl>
+    </article>
+    <article class="prod">
+      <span class="idx">03</span>
+      <div><span class="tag">Wide Range</span><h3 class="ko">STS 일반재 / 판재</h3><h3 class="en">Standard STS Sheet / Coil</h3>
+        <p class="prod-desc ko">클램프 밴드, 배터리케이스, 안경테, 믹서기 칼날 등 다양한 생활·산업용 소재입니다.</p>
+        <p class="prod-desc en">For clamp bands, battery cases, eyeglass frames and other industrial uses.</p></div>
+      <div>
+        <div class="thk">0.3 – 1.5<small>t</small></div>
+        <div class="range"><i style="left:71.8%;width:28.2%"></i></div>
+        <div class="range-axis"><span style="left:0">0.005</span><span style="left:52.5%">0.1</span><span style="left:71.8%">0.3</span><span style="left:100%">1.5 mm</span></div>
+      </div>
+      <dl>
+        <div><dt class="ko">강종</dt><dt class="en">Grade</dt><dd>304 · 430 · 301 · 316L</dd></div>
+        <div><dt class="ko">폭</dt><dt class="en">Width</dt><dd>100 – 350 mm</dd></div>
+        <div><dt class="ko">내경</dt><dt class="en">I.D.</dt><dd>150 – 508 mm</dd></div>
+        <div><dt class="ko">적용</dt><dt class="en">Use</dt><dd class="ko">Clamp Band · 배터리케이스 · 안경테 · 메탈카드</dd><dd class="en">Clamp Band · Battery Case · Eyeglass Frame · Metal Card</dd></div>
+      </dl>
+    </article>
+
+    <div class="tol">
+      <dl>
+        <div><dt class="ko">두께 공차</dt><dt class="en">Thickness tol.</dt><dd>±5%<small>AIMING 1–3%</small></dd></div>
+        <div><dt class="ko">폭 공차</dt><dt class="en">Width tol.</dt><dd>±0.01mm<small>AIMING ±0.005</small></dd></div>
+        <div><dt class="ko">표면 조도</dt><dt class="en">Roughness</dt><dd>Ra 0.005–0.8<small>μm</small></dd></div>
+      </dl>
+      <button type="button" class="tol-btn" onclick="openSpecChart()"><span class="ko">제조 가능 범위 보기</span><span class="en">Manufacturing Range</span> <span class="arr">→</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- 03 APPLICATION -->
+<section class="sec sec-white" id="application">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-label"><span>03</span> Applications</div>
+        <h2 class="ko">보이지 않는 곳에서,<br>첨단 산업을 받칩니다.</h2>
+        <h2 class="en">Unseen, but inside<br>advanced industries.</h2>
+      </div>
+      <div class="sec-desc">
+        <p class="ko">자동차 · 2차전지 · IoT · 정보통신 기기 등 STS 소재가 쓰이는 사업 영역 전반에 공급합니다.</p>
+        <p class="en">Automotive, EV batteries, IoT, ICT components and beyond.</p>
+      </div>
+    </div>
+    <div class="apps">
+      <article class="app">
+        <div class="app-img"><img src="./images/app-battery.webp" alt="2차전지 ESS" width="1280" height="1280" loading="lazy" decoding="async"></div>
+        <div class="app-body"><span class="idx">A</span><h3 class="ko">2차전지 / ESS</h3><h3 class="en">Battery / ESS</h3>
+          <ul class="ko"><li>원통형 배터리 · 배터리케이스</li><li>연료전지 분리판</li><li>배터리셀 파우치 · EV 경량화 소재</li></ul>
+          <ul class="en"><li>Cylindrical Battery · Battery Case</li><li>Fuel Cell Separator</li><li>Cell Pouch · EV Lightweight Materials</li></ul></div>
+      </article>
+      <article class="app">
+        <div class="app-img"><img src="./images/app-mobile.webp" alt="모바일 전자" width="1280" height="698" loading="lazy" decoding="async"></div>
+        <div class="app-body"><span class="idx">B</span><h3 class="ko">모바일 / 전자</h3><h3 class="en">Mobile / Electronics</h3>
+          <ul class="ko"><li>스마트폰 내장재 · Vapor Chamber</li><li>Foldable Display Hinge</li><li>프린터 부품 · IoT 기기 소재</li></ul>
+          <ul class="en"><li>Smartphone Parts · Vapor Chamber</li><li>Foldable Display Hinge</li><li>Printer Parts · IoT Devices</li></ul></div>
+      </article>
+      <article class="app">
+        <div class="app-img"><img src="./images/app-auto.webp" alt="자동차 EV" width="1280" height="698" loading="lazy" decoding="async"></div>
+        <div class="app-body"><span class="idx">C</span><h3 class="ko">자동차 / EV</h3><h3 class="en">Automotive / EV</h3>
+          <ul class="ko"><li>자동차 가스켓 · Bellows</li><li>EGR Cooler · ABS Sol V/V</li><li>브레이크패드 스프링</li></ul>
+          <ul class="en"><li>Auto Gasket · Bellows</li><li>EGR Cooler · ABS Sol V/V</li><li>Brake Pad Spring</li></ul></div>
+      </article>
+      <article class="app">
+        <div class="app-img"><img src="./images/app-industry.webp" alt="산업용" width="1280" height="698" loading="lazy" decoding="async"></div>
+        <div class="app-body"><span class="idx">D</span><h3 class="ko">산업용</h3><h3 class="en">Industrial</h3>
+          <ul class="ko"><li>화학정제필터 · OPGW · 주름관</li><li>메탈카드 · 안경테 · 주사침</li><li>샤워기줄 · 믹서기 칼날</li></ul>
+          <ul class="en"><li>Chemical Filter · OPGW · Corrugated Tube</li><li>Metal Card · Eyeglass Frame · Needle</li><li>Shower Hose · Blender Blade</li></ul></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 04 FACILITY -->
+<section class="sec" id="facility">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-label"><span>04</span> Facility</div>
+        <h2 class="ko">설비를 직접 만들고,<br>직접 운영합니다.</h2>
+        <h2 class="en">We build our equipment,<br>and run it ourselves.</h2>
+      </div>
+      <div class="sec-desc">
+        <p class="ko">압연부터 열처리, 형상 교정, 탈지까지 핵심 설비를 자체 제작·설치·운영합니다. 그래서 원가는 낮추고 품질은 끝까지 책임질 수 있습니다.</p>
+        <p class="en">From rolling to annealing, levelling and de-greasing, our core lines are built and operated in-house — for unmatched cost efficiency and quality.</p>
+      </div>
+    </div>
+
+    <article class="feature">
+      <div class="feature-img"><img src="./images/sendzimir.webp" alt="5μm 초정밀 압연기" width="1280" height="720" loading="lazy" decoding="async"></div>
+      <div class="feature-body">
+        <div class="fac-top"><span class="idx">01 / 06</span><span class="tag ko">국내 최초·유일</span><span class="tag en">Korea's First &amp; Only</span></div>
+        <h3 class="ko">초정밀 압연기 (5μm)</h3><h3 class="en">5μm Ultra-Precision Rolling Mill</h3>
+        <div class="feature-big">0.005<small>mm</small></div>
+        <div class="feature-cap ko">최소 압연 두께</div><div class="feature-cap en">Minimum rolling thickness</div>
+        <dl class="spec">
+          <div><dt class="ko">제조사</dt><dt class="en">Maker</dt><dd>Sendzimir (Japan)</dd></div>
+          <div><dt class="ko">폭</dt><dt class="en">Width</dt><dd class="mono">250 – 350 mm</dd></div>
+          <div><dt class="ko">환경</dt><dt class="en">Environment</dt><dd class="ko">클린룸 운영</dd><dd class="en">Clean room</dd></div>
+        </dl>
+      </div>
+    </article>
+
+    <div class="fac-list">
+      <article class="fac">
+        <span class="idx">02</span>
+        <div class="fac-img"><img src="./images/sendzimir2.webp" alt="30μm 정밀 압연기" width="1280" height="720" loading="lazy" decoding="async"></div>
+        <div><span class="tag ko">특허 등록 '24.10</span><span class="tag en">Patented '24.10</span><h4 class="ko">정밀 압연기 (30μm)</h4><h4 class="en">30μm Precision Rolling Mill</h4></div>
+        <div class="fac-key">MIN 0.030 mm<br>LASER AGS</div>
+        <p class="ko">Sendzimir 제. 국내 최초 레이저 AGS 두께 측정 시스템으로 Pitch 오차를 최소화합니다.</p>
+        <p class="en">Sendzimir mill with Korea's first Laser AGS thickness gauge, minimizing pitch error.</p>
+      </article>
+      <article class="fac">
+        <span class="idx">03</span>
+        <div class="fac-img"><img src="./images/bal-line.webp" alt="광휘소둔 열처리 라인" width="1280" height="720" loading="lazy" decoding="async"></div>
+        <div><span class="tag ko">자체 제작 · '24.9</span><span class="tag en">In-house · '24.9</span><h4 class="ko">광휘소둔 열처리 라인 (BAL)</h4><h4 class="en">Bright Annealing Line (BAL)</h4></div>
+        <div class="fac-key">1,100 °C<br>ENERGY −50%</div>
+        <p class="ko">자체 제작으로 신품의 30% 비용. 수소가스 발생기와 연계해 에너지를 절감합니다.</p>
+        <p class="en">Built in-house at 30% of new cost. Linked to our H₂ generator for 50% energy saving.</p>
+      </article>
+      <article class="fac">
+        <span class="idx">04</span>
+        <div class="fac-img"><img src="./images/tll-line.webp" alt="형상교정 라인" width="1280" height="720" loading="lazy" decoding="async"></div>
+        <div><span class="tag ko">품질 보증</span><span class="tag en">Quality</span><h4 class="ko">형상교정 라인 (TLL)</h4><h4 class="en">Tension Levelling Line (TLL)</h4></div>
+        <div class="fac-key">TENSION LEVELLING<br>CLEAN ROOM</div>
+        <p class="ko">Tension Levelling 공정으로 평탄도를 보증하고, 클린룸에서 정밀재의 최종 품질을 확보합니다.</p>
+        <p class="en">Flatness guaranteed by tension levelling, with final quality secured in a clean room.</p>
+      </article>
+      <article class="fac">
+        <span class="idx">05</span>
+        <div class="fac-img"><img src="./images/h2-gen.webp" alt="수소가스 발생기" width="1280" height="720" loading="lazy" decoding="async"></div>
+        <div><span class="tag ko">업계 최초 도입</span><span class="tag en">Industry First</span><h4 class="ko">수소가스 발생기</h4><h4 class="en">Hydrogen Gas Generator</h4></div>
+        <div class="fac-key">H₂ SELF-GENERATION<br>ELECTROLYSIS</div>
+        <p class="ko">수전해 방식으로 수소가스를 직접 만들어, 외부 변수 없이 안정적으로 운영합니다.</p>
+        <p class="en">Electrolysis-based H₂ self-generation for a stable, eco-friendly utility.</p>
+      </article>
+      <article class="fac">
+        <span class="idx">06</span>
+        <div class="fac-img"><img src="./images/dgl-line.webp" alt="고청정 탈지 라인" width="1280" height="580" loading="lazy" decoding="async"></div>
+        <div><span class="tag">'26.1</span><h4 class="ko">고청정 탈지 라인 (DGL)</h4><h4 class="en">High-Purity De-Greasing Line (DGL)</h4></div>
+        <div class="fac-key">MEDICAL · SEMICON<br>GRADE CLEANLINESS</div>
+        <p class="ko">의료·반도체급 표면 청결 기준을 충족하는 최고 수준의 표면 품질을 보장합니다.</p>
+        <p class="en">Meets medical and semiconductor-grade surface cleanliness standards.</p>
+      </article>
+    </div>
+
+    <div class="flow">
+      <div class="flow-title">Production flow <span class="ko">— 원자재에서 출하까지</span><span class="en">— raw material to delivery</span></div>
+      <ol>
+        <li><div class="code">INCOMING</div><div class="name ko">원자재 입고</div><div class="name en">Raw Material</div></li>
+        <li class="hl"><div class="code">ZRM</div><div class="name ko">냉간 압연</div><div class="name en">Cold Rolling</div></li>
+        <li><div class="code">BAL</div><div class="name ko">광휘소둔</div><div class="name en">Bright Annealing</div></li>
+        <li><div class="code">TLL</div><div class="name ko">형상 교정</div><div class="name en">Tension Levelling</div></li>
+        <li><div class="code">DGL</div><div class="name ko">탈지 처리</div><div class="name en">De-Greasing</div></li>
+        <li><div class="code">QC / QA</div><div class="name ko">품질 검사</div><div class="name en">Quality Check</div></li>
+        <li><div class="code">DELIVERY</div><div class="name ko">자동포장 · 출하</div><div class="name en">Pack &amp; Ship</div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 05 NEWS -->
+<section class="sec sec-white" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-label"><span>05</span> News</div>
+        <h2 class="ko">최신 소식</h2>
+        <h2 class="en">Latest news</h2>
+      </div>
+    </div>
+    <div class="news">
+      <article class="news-item"><div class="date">2025.07<b class="ko">투자유치</b><b class="en">Investment</b></div><div>
+        <h3 class="ko">시리즈B 투자 유치 — 코오롱인베스트먼트 · BNK투자증권 · 골든오크벤처스</h3><h3 class="en">Series B secured — Kolon Investment, BNK Securities, Golden Oak Ventures</h3>
+        <p class="ko">초극박 STS 시장 선도를 위한 설비 확장과 글로벌 진출에 박차를 가합니다.</p><p class="en">Accelerating facility expansion and global entry in ultra-thin STS.</p></div></article>
+      <article class="news-item"><div class="date">2024.10<b class="ko">특허 · 수상</b><b class="en">Patent</b></div><div>
+        <h3 class="ko">Laser AGS 온라인 두께 측정 시스템 특허 등록, 우수특허 대상 수상</h3><h3 class="en">Laser AGS patent registered — Outstanding Patent Award</h3>
+        <p class="ko">국내 최초로 압연기에 레이저 두께 측정을 적용해 정밀 강판 프린팅 Pitch 오차를 최소화했습니다.</p><p class="en">Korea's first Laser AGS for rolling mills minimizes pitch error in precision steel printing.</p></div></article>
+      <article class="news-item"><div class="date">2024.09<b class="ko">설비 완공</b><b class="en">Facility</b></div><div>
+        <h3 class="ko">광휘소둔 열처리 라인(BAL) 완공 — 업계 최초 수소가스 발생기 도입</h3><h3 class="en">BAL completed — industry's first H₂ gas generator</h3>
+        <p class="ko">자체 제작 BAL 라인으로 에너지 50%를 절감하고 친환경 제조를 실현합니다.</p><p class="en">Self-built BAL with H₂ generator — 50% energy savings, eco-friendly manufacturing.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 06 CONTACT -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-label"><span>06</span> Contact</div>
+        <h2 class="ko">필요한 두께와 규격을<br>알려주세요.</h2>
+        <h2 class="en">Tell us the thickness<br>and spec you need.</h2>
+      </div>
+      <div class="sec-desc">
+        <p class="ko">문의를 남겨주시면 영업팀이 확인 후 연락드립니다.</p>
+        <p class="en">Leave an inquiry and our sales team will get back to you.</p>
+      </div>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <dl class="cinfo">
+          <div><dt>Sales</dt><dd><span class="ko">조성철 영업팀장</span><span class="en">Sales Manager Cho</span><br><span class="sub mono">010-2015-2846</span></dd></div>
+          <div><dt>Email</dt><dd class="mono">sccho@amsteel.co.kr</dd></div>
+          <div><dt>Tel / Fax</dt><dd class="mono">031-493-4880 / 031-493-4882</dd></div>
+          <div><dt>Address</dt><dd class="ko">경기도 안산시 단원구 산단로 35번길 82<br><span class="sub">(목내동 405-5) · 15610</span></dd><dd class="en">82, Sandan-ro 35beon-gil, Danwon-gu<br><span class="sub">Ansan-si, Gyeonggi-do 15610</span></dd></div>
+          <div><dt>Hours</dt><dd class="ko">월–금 08:00 – 17:00</dd><dd class="en">Mon–Fri 08:00 – 17:00 KST</dd></div>
+        </dl>
+        <a class="link-arr map ko ix" href="https://map.naver.com/v5/search/경기도 안산시 단원구 산단로 35번길 82" target="_blank" rel="noopener">네이버 지도로 보기 <span class="arr">→</span></a>
+        <a class="link-arr map en ix" href="https://map.naver.com/v5/search/경기도 안산시 단원구 산단로 35번길 82" target="_blank" rel="noopener">Open in Naver Maps <span class="arr">→</span></a>
+      </div>
+      <div class="form">
+        <div class="field"><label for="f-company"><span class="ko">회사명</span><span class="en">Company</span></label><input type="text" id="f-company" autocomplete="organization"></div>
+        <div class="field"><label for="f-name"><span class="ko">담당자</span><span class="en">Name</span><em>*</em></label><input type="text" id="f-name" autocomplete="name"></div>
+        <div class="field"><label for="f-email"><span class="ko">이메일</span><span class="en">Email</span><em>*</em></label><input type="email" id="f-email" placeholder="name@company.com" autocomplete="email"></div>
+        <div class="field"><label for="f-phone"><span class="ko">연락처</span><span class="en">Phone</span></label><input type="text" id="f-phone" placeholder="010-0000-0000" autocomplete="tel"></div>
+        <div class="field full"><label for="f-spec"><span class="ko">문의 제품 / 규격</span><span class="en">Product / Spec</span></label><input type="text" id="f-spec" placeholder="STS 304 · 0.02t × 300mm · BA"></div>
+        <div class="field full"><label for="f-msg"><span class="ko">문의 내용</span><span class="en">Message</span><em>*</em></label><textarea id="f-msg"></textarea></div>
         <!-- 스팸 방지용 허니팟: 사람에게는 보이지 않음. 봇이 채우면 발송하지 않음 -->
         <div class="hp-field" aria-hidden="true"><label>Website<input type="text" id="f-website" tabindex="-1" autocomplete="off"></label></div>
-        <button class="btn-primary ko" style="width:100%" onclick="sendInquiry()">문의 보내기 →</button>
-        <button class="btn-primary en" style="width:100%" onclick="sendInquiry()">Send Inquiry →</button>
-        <p style="font-size:11.5px;color:var(--muted);margin-top:12px;text-align:center" class="ko">📧 담당 영업팀장(sccho@amsteel.co.kr)에게 이메일로 발송됩니다.</p>
-        <p style="font-size:11.5px;color:var(--muted);margin-top:12px;text-align:center" class="en">📧 Inquiry will be sent to our sales manager via email.</p>
+        <div class="form-foot">
+          <small class="ko">* 표시는 필수 항목입니다. 담당 영업팀장(sccho@amsteel.co.kr)에게 이메일로 발송됩니다.</small>
+          <small class="en">* Required. Your inquiry is emailed to our sales manager.</small>
+          <button type="button" class="btn-primary btn-accent ko ix" onclick="sendInquiry()">문의 보내기 →</button>
+          <button type="button" class="btn-primary btn-accent en ix" onclick="sendInquiry()">Send Inquiry →</button>
+        </div>
       </div>
     </div>
   </div>
-</div>
 </section>
 
 <!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div class="ftop">
-      <div>
-        <div class="fbrand-name">AMSTEEL</div>
-        <p class="fbrand-sub ko">초극박 STS 정밀 소재 전문 기업<br>Better is not enough, Be Different</p>
-        <p class="fbrand-sub en">Ultra-Thin STS Precision Materials Specialist<br>Better is not enough, Be Different</p>
-        <div class="fbrand-biz ko">대표이사: 고병현 · 사업자등록번호: 251-86-02110<br>경기도 안산시 단원구 산단로 35번길 82 (우 15610)<br>TEL 031-493-4880 · FAX 031-493-4882 · sccho@amsteel.co.kr</div>
-        <div class="fbrand-biz en">CEO: Ko Byeong-hyeon · Biz. Reg.: 251-86-02110<br>82, Sandan-ro 35beon-gil, Danwon-gu, Ansan 15610<br>TEL 031-493-4880 · FAX 031-493-4882</div>
-      </div>
-      <div class="fcol">
-        <h4 class="ko">바로가기</h4><h4 class="en">Links</h4>
-        <ul>
-          <li><a href="#about" class="ko">회사소개</a><a href="#about" class="en">About</a></li>
-          <li><a href="#products" class="ko">제품소개</a><a href="#products" class="en">Products</a></li>
-          <li><a href="#facility" class="ko">제조설비</a><a href="#facility" class="en">Facility</a></li>
-          <li><a href="#news" class="ko">뉴스</a><a href="#news" class="en">News</a></li>
-          <li><a href="#contact" class="ko">문의</a><a href="#contact" class="en">Contact</a></li>
-        </ul>
-      </div>
-      <div class="fcol">
-        <h4 class="ko">제품군</h4><h4 class="en">Products</h4>
-        <ul>
-          <li><a href="#products" class="ko">STS 초극박 정밀재</a><a href="#products" class="en">Ultra-Thin</a></li>
-          <li><a href="#products" class="ko">STS 정밀재 코일</a><a href="#products" class="en">Precision Coil</a></li>
-          <li><a href="#products" class="ko">STS 일반재/판재</a><a href="#products" class="en">Standard Sheet</a></li>
-          <li><a href="#contact" class="ko">맞춤 제작 문의</a><a href="#contact" class="en">Custom Order</a></li>
-        </ul>
-      </div>
-      <div class="fcol">
-        <h4>Certifications</h4>
-        <ul>
-          <li><a href="#">ISO 9001:2015</a></li>
-          <li><a href="#">ISO 14001:2015</a></li>
-          <li><a href="#" class="ko">벤처기업 인증</a><a href="#" class="en">Venture Cert.</a></li>
-          <li><a href="#" class="ko">우수특허 대상</a><a href="#" class="en">Outstanding Patent</a></li>
-        </ul>
-      </div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div><svg class="ci" viewBox="0 0 226.77 50.96" role="img" aria-label="AMSTEEL Advanced Material"><path class="logo-mark" d="M14.87,0.48L0.00,32.54L8.13,32.54L22.99,0.48Z"/><path class="logo-type" d="M60.45,47.97L61.97,47.97L61.21,43.35ZM64.05,50.86L62.46,50.86L62.19,49.20L60.25,49.20L59.98,50.86L58.53,50.86L60.13,41.73L62.44,41.73Z"/><path class="logo-type" d="M67.79,43.04L67.79,49.56L68.68,49.56C68.93,49.56 69.13,49.49 69.27,49.36C69.41,49.23 69.49,49.00 69.49,48.67L69.49,43.92C69.49,43.59 69.41,43.36 69.27,43.23C69.13,43.10 68.93,43.04 68.68,43.04ZM66.22,41.73L68.71,41.73C69.50,41.73 70.10,41.93 70.48,42.31C70.87,42.69 71.06,43.25 71.06,43.99L71.06,48.61C71.06,49.34 70.87,49.90 70.48,50.29C70.10,50.67 69.50,50.86 68.71,50.86L66.22,50.86Z"/><path class="logo-type" d="M75.87,49.18L77.07,41.73L78.52,41.73L76.97,50.86L74.62,50.86L73.07,41.73L74.66,41.73Z"/><path class="logo-type" d="M81.83,47.97L83.35,47.97L82.59,43.35ZM85.43,50.86L83.84,50.86L83.57,49.20L81.63,49.20L81.36,50.86L79.91,50.86L81.52,41.73L83.83,41.73Z"/><path class="logo-type" d="M89.00,44.25L89.00,50.86L87.58,50.86L87.58,41.73L89.56,41.73L91.18,47.20L91.18,41.73L92.59,41.73L92.59,50.86L90.97,50.86Z"/><path class="logo-type" d="M99.73,47.46L99.73,48.67C99.73,49.41 99.53,49.98 99.13,50.37C98.74,50.77 98.15,50.96 97.38,50.96C96.60,50.96 96.02,50.77 95.62,50.37C95.23,49.98 95.03,49.41 95.03,48.67L95.03,43.92C95.03,43.19 95.23,42.62 95.62,42.22C96.02,41.83 96.60,41.63 97.38,41.63C98.15,41.63 98.74,41.83 99.13,42.22C99.53,42.62 99.73,43.19 99.73,43.92L99.73,44.81L98.24,44.81L98.24,43.83C98.24,43.50 98.16,43.27 98.02,43.13C97.87,43.00 97.67,42.93 97.42,42.93C97.17,42.93 96.97,43.00 96.83,43.13C96.68,43.27 96.60,43.50 96.60,43.83L96.60,48.76C96.60,49.09 96.68,49.32 96.83,49.45C96.97,49.58 97.17,49.65 97.42,49.65C97.67,49.65 97.87,49.58 98.02,49.45C98.16,49.32 98.24,49.09 98.24,48.76L98.24,47.46Z"/><path class="logo-type" d="M103.70,45.58L105.87,45.58L105.87,46.88L103.70,46.88L103.70,49.56L106.43,49.56L106.43,50.86L102.12,50.86L102.12,41.73L106.43,41.73L106.43,43.04L103.70,43.04Z"/><path class="logo-type" d="M110.41,43.04L110.41,49.56L111.30,49.56C111.55,49.56 111.75,49.49 111.89,49.36C112.03,49.23 112.11,49.00 112.11,48.67L112.11,43.92C112.11,43.59 112.03,43.36 111.89,43.23C111.75,43.10 111.55,43.04 111.30,43.04ZM108.84,41.73L111.33,41.73C112.12,41.73 112.72,41.93 113.10,42.31C113.49,42.69 113.68,43.25 113.68,43.99L113.68,48.61C113.68,49.34 113.49,49.90 113.10,50.29C112.72,50.67 112.12,50.86 111.33,50.86L108.84,50.86Z"/><path class="logo-type" d="M123.12,48.21L124.19,41.74L126.39,41.74L126.39,50.86L124.90,50.86L124.90,44.32L123.81,50.86L122.31,50.86L121.14,44.41L121.14,50.86L119.76,50.86L119.76,41.74L121.96,41.74Z"/><path class="logo-type" d="M130.48,47.97L132.00,47.97L131.24,43.35ZM134.07,50.86L132.48,50.86L132.21,49.20L130.27,49.20L130.00,50.86L128.55,50.86L130.16,41.73L132.47,41.73Z"/><path class="logo-type" d="M135.24,41.73L140.11,41.73L140.11,43.04L138.46,43.04L138.46,50.86L136.88,50.86L136.88,43.04L135.24,43.04Z"/><path class="logo-type" d="M143.81,45.58L145.98,45.58L145.98,46.88L143.81,46.88L143.81,49.56L146.54,49.56L146.54,50.86L142.24,50.86L142.24,41.73L146.54,41.73L146.54,43.04L143.81,43.04Z"/><path class="logo-type" d="M150.52,43.04L150.52,45.84L151.14,45.84C151.44,45.84 151.67,45.77 151.84,45.63C152.00,45.49 152.09,45.24 152.09,44.88L152.09,43.98C152.09,43.65 152.02,43.41 151.89,43.26C151.76,43.11 151.56,43.04 151.28,43.04ZM152.25,50.86C152.23,50.80 152.21,50.74 152.19,50.69C152.17,50.64 152.15,50.57 152.14,50.50C152.12,50.42 152.11,50.32 152.11,50.20C152.10,50.07 152.10,49.92 152.10,49.74L152.10,48.30C152.10,47.88 152.02,47.58 151.86,47.41C151.69,47.23 151.43,47.14 151.07,47.14L150.52,47.14L150.52,50.86L148.95,50.86L148.95,41.73L151.33,41.73C152.15,41.73 152.74,41.91 153.11,42.26C153.48,42.60 153.66,43.13 153.66,43.83L153.66,44.55C153.66,45.49 153.32,46.11 152.63,46.40C153.03,46.55 153.31,46.79 153.46,47.13C153.60,47.46 153.68,47.87 153.68,48.34L153.68,49.75C153.68,49.98 153.69,50.18 153.71,50.35C153.73,50.51 153.77,50.69 153.85,50.86Z"/><path class="logo-type" d="M156.15,41.73L157.72,41.73L157.72,50.86L156.15,50.86Z"/><path class="logo-type" d="M161.81,47.97L163.33,47.97L162.57,43.35ZM165.41,50.86L163.82,50.86L163.54,49.20L161.61,49.20L161.34,50.86L159.89,50.86L161.49,41.73L163.80,41.73Z"/><path class="logo-type" d="M167.57,41.73L169.15,41.73L169.15,49.56L171.75,49.56L171.75,50.86L167.57,50.86Z"/><path class="logo-type" d="M136.52,0.89L107.30,0.89L110.65,7.32L118.76,7.32L118.76,32.39L125.46,32.39L125.46,7.32L133.18,7.32Z"/><path class="logo-type" d="M165.08,19.75L165.08,13.19L140.38,13.19L140.38,32.39L165.08,32.39L165.08,25.83L147.03,25.83L147.03,19.75Z"/><path class="logo-type" d="M105.88,22.85C105.88,17.59 101.60,13.31 96.34,13.31L85.74,13.31C84.15,13.31 82.85,12.02 82.85,10.43C82.85,8.84 84.15,7.55 85.74,7.55L103.33,7.55L103.33,0.89L85.57,0.89C80.31,0.89 76.03,5.17 76.03,10.43C76.03,15.69 80.31,19.97 85.57,19.97L96.19,19.97C97.78,19.97 99.07,21.26 99.07,22.85C99.07,24.44 97.78,25.73 96.19,25.73L77.58,25.73L77.58,32.39L96.34,32.39C101.60,32.39 105.88,28.11 105.88,22.85"/><path class="logo-type" d="M140.38,1.02L140.38,7.54L162.74,7.54L166.08,1.02Z"/><path class="logo-type" d="M195.94,19.75L195.94,13.19L171.24,13.19L171.24,32.39L195.94,32.39L195.94,25.83L177.89,25.83L177.89,19.75Z"/><path class="logo-type" d="M202.08,0.89L202.08,32.39L226.77,32.39L226.77,25.83L208.72,25.83L208.72,0.89Z"/><path class="logo-type" d="M171.24,1.02L171.24,7.54L193.59,7.54L196.94,1.02Z"/><path class="logo-type" d="M71.13,32.39L71.12,0.00L55.82,15.61L40.52,-0.00L40.51,32.39L47.12,32.39L47.12,15.68L55.82,24.48L64.53,15.68L64.53,32.39Z"/><path class="logo-type" d="M36.13,32.39L28.76,15.45L21.12,15.45L28.49,32.39Z"/></svg><p class="slogan">Better is not enough, Be Different.</p></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="#about" class="ko">회사소개</a><a href="#about" class="en">About</a></li>
+        <li><a href="#facility" class="ko">제조설비</a><a href="#facility" class="en">Facility</a></li>
+        <li><a href="#news" class="ko">뉴스</a><a href="#news" class="en">News</a></li>
+        <li><a href="#contact" class="ko">문의</a><a href="#contact" class="en">Contact</a></li></ul></div>
+      <div><h4>Products</h4><ul>
+        <li><a href="#products" class="ko">STS 초극박 정밀재</a><a href="#products" class="en">Ultra-Thin STS</a></li>
+        <li><a href="#products" class="ko">STS 정밀재 코일</a><a href="#products" class="en">Precision Coil</a></li>
+        <li><a href="#products" class="ko">STS 일반재 / 판재</a><a href="#products" class="en">Standard Sheet</a></li>
+        <li><a href="#contact" class="ko">맞춤 제작 문의</a><a href="#contact" class="en">Custom Order</a></li></ul></div>
+      <div><h4>Certifications</h4><ul>
+        <li>ISO 9001:2015</li><li>ISO 14001:2015</li>
+        <li><span class="ko">벤처기업 인증</span><span class="en">Venture Cert.</span></li>
+        <li><span class="ko">우수특허 대상</span><span class="en">Outstanding Patent</span></li></ul></div>
     </div>
-    <div class="fbot">
-      <div class="fcopy">© 2026 AMSTEEL Co., Ltd. All rights reserved.</div>
-      <div class="fcopy ko">사업자등록번호 251-86-02110</div>
-      <div class="fcopy en">Biz. Reg. 251-86-02110</div>
+    <div class="foot-biz">
+      <div class="ko">에이엠스틸㈜ · 대표이사 고병현 · 사업자등록번호 251-86-02110<br>경기도 안산시 단원구 산단로 35번길 82 (우 15610) · TEL 031-493-4880 · FAX 031-493-4882 · sccho@amsteel.co.kr</div>
+      <div class="en">AMSTEEL Co., Ltd. · CEO Ko Byeong-hyeon · Biz. Reg. 251-86-02110<br>82, Sandan-ro 35beon-gil, Danwon-gu, Ansan 15610 · TEL 031-493-4880 · FAX 031-493-4882</div>
+      <div class="mono">© 2026 AMSTEEL Co., Ltd. All rights reserved.</div>
     </div>
   </div>
 </footer>
 
 <!-- 맨 위로 버튼 -->
-<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="맨 위로">
-  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M18 15l-6-6-6 6"/>
-  </svg>
+<button class="scroll-top" id="scrollTop" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="맨 위로" aria-label="맨 위로">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
 </button>
 
 <!-- 인증서 팝업 모달 -->
 <div id="cert-modal" class="modal" onclick="closeModal('cert-modal',event)">
   <div class="modal-inner">
-    <button class="modal-close" onclick="document.getElementById('cert-modal').classList.remove('open')">✕</button>
+    <button class="modal-close" type="button" aria-label="닫기" onclick="document.getElementById('cert-modal').classList.remove('open')">✕</button>
     <img id="cert-modal-img" src="" alt="인증서" onclick="event.stopPropagation()">
   </div>
 </div>
@@ -588,8 +434,8 @@
 <!-- 제조 가능 범위 팝업 모달 -->
 <div id="spec-modal" class="modal" onclick="closeModal('spec-modal',event)">
   <div class="modal-inner">
-    <button class="modal-close" onclick="document.getElementById('spec-modal').classList.remove('open')">✕</button>
-    <img src="./images/spec-chart.jpg" alt="제조 가능 범위" onclick="event.stopPropagation()" style="display:block;max-width:100%;max-height:88vh;border-radius:16px;box-shadow:0 24px 80px rgba(0,0,0,.5)" loading="lazy" decoding="async">
+    <button class="modal-close" type="button" aria-label="닫기" onclick="document.getElementById('spec-modal').classList.remove('open')">✕</button>
+    <img src="./images/spec-chart.jpg" alt="제조 가능 범위" onclick="event.stopPropagation()" loading="lazy" decoding="async">
   </div>
 </div>
 

@@ -24,7 +24,7 @@ GitHub Pages(`daniel830922/amsteel-website`, `main` 브랜치)로 배포하는 �
 index.html        마크업만 (CSS·JS는 외부 파일)
 css/style.css     전체 스타일 (디자인 토큰은 맨 위 :root)
 js/i18n.js        한/영 전환 — 전역 변수 lang 정의
-js/main.js        스무스 스크롤, 네비 활성화, 햄버거 메뉴, 맨 위로 버튼
+js/main.js        스무스 스크롤, 네비 활성화·배경 전환, 햄버거 메뉴, 맨 위로 버튼
 js/modal.js       인증서 4장 팝업, 제조 가능 범위 차트 팝업, Esc 닫기
 js/contact.js     문의 폼 (Web3Forms 발송, 실패 시 mailto 확인)
 js/hero.js        히어로: 영상 → 사진 5장 슬라이드 → 영상 무한 반복
@@ -37,26 +37,33 @@ images/           모든 이미지·영상
 
 ## 디자인 토큰 (`css/style.css`의 `:root`)
 
+2026년 리뉴얼 디자인. 색은 CI 가이드(`AMSTEEL+LOGO.ai`) 기준이다.
+
 | 토큰 | 값 | 용도 |
 |---|---|---|
-| `--navy` / `--navy2` / `--navy3` | `#07122a` / `#0d1f45` / `#112558` | 어두운 배경(히어로, 네비, 푸터) |
-| `--blue` | `#1a56db` | 주 강조색, 버튼 |
-| `--cyan` / `--cyan2` | `#38bdf8` / `#0ea5e9` | 보조 강조, 그라데이션, 호버 |
-| `--silver` / `--silver2` | `#94a3b8` / `#cbd5e1` | 어두운 배경 위 보조 글자 |
-| `--light` | `#f0f4fb` | 밝은 섹션 배경 |
-| `--white` | `#fff` | 흰색 |
-| `--text` / `--muted` | `#1e293b` / `#64748b` | 본문 / 보조 글자 |
-| `--border` | `#e2e8f0` | 테두리 |
-| `--gold` | `#f59e0b` | 포인트(배지 등) |
-| `--ff` | `'Inter','Noto Sans KR',sans-serif` | 전체 글꼴 (Google Fonts에서 로드) |
+| `--accent` | `#0086D1` | **CI 공식 블루.** 유일한 강조색 (버튼, 태그, 활성 표시) |
+| `--ci-dark` / `--ci-gray` | `#3E3A39` / `#9FA0A0` | CI 공식 다크 / 그레이 (흰 바탕 로고) |
+| `--ink` / `--ink-deep` | `#0A0F1A` / `#05080F` | 어두운 바탕 (히어로·네비·문의 / 푸터) |
+| `--steel-700` / `--steel-500` / `--steel-300` / `--steel-100` | `#2B3441` / `#6B7685` / `#AEB6C1` / `#E4E7EC` | 보조 글자, 라벨, 어두운 바탕 위 글자, 구분선 |
+| `--paper` / `--white` | `#F4F5F7` / `#FFFFFF` | 밝은 섹션 바탕 (두 가지를 번갈아 씀) |
+| `--ff` | Pretendard Variable | 본문·제목 (jsDelivr CDN) |
+| `--mono` | JetBrains Mono | 숫자, 사양, 영문 라벨 (Google Fonts) |
 
 - 새 색상은 하드코딩하지 말고 위 토큰을 쓴다. 꼭 필요하면 `:root`에 토큰을 추가한다.
-- 반응형 기준: `1024px`, `900px`, `680px` (`max-width`).
+- 스타일 원칙: 그림자·그라데이션·이모지·둥근 카드를 쓰지 않는다. 모서리 2px, 1px 구분선, 숫자는 mono.
+- 반응형 기준: `1080px`(햄버거 메뉴로 전환), `640px` (`max-width`).
+
+## CI 로고
+
+- 로고는 `index.html`에 인라인 SVG(`<svg class="ci">`)로 네비와 푸터 두 곳에 들어 있다. 사선 마크는 `.logo-mark`(CI 블루), 글자는 `.logo-type`(`currentColor`, 어두운 바탕에선 흰색)이다.
+- 파일 버전: `images/amsteel-logo.svg`(흰 바탕용, 다크 글자), `images/amsteel-logo-reverse.svg`(어두운 바탕용, 흰 글자).
+- 로고 모양을 손으로 다시 그리지 않는다. CI 원본에서 뽑은 패스를 그대로 쓴다.
 
 ## 한/영 전환
 
 - 문구는 한국어 요소에 `class="ko"`, 영어 요소에 `class="en"`을 붙여 **둘 다** 마크업에 넣는다.
-- `body`의 클래스가 `lang-ko` 또는 `lang-en`이고, CSS가 반대 언어를 숨긴다. 블록 요소는 `display:block`, `span.ko`/`span.en`은 `inline`으로 보인다.
+- `body`의 클래스가 `lang-ko` 또는 `lang-en`이고, CSS가 반대 언어를 숨긴다. 블록 요소는 `display:block`, `span`/`b`는 `inline`으로 보인다.
+- 버튼·링크처럼 `inline-flex`로 보여야 하는 요소는 `class="ko ix"`처럼 `.ix`를 함께 붙인다. (`.ko`/`.en`은 flex·grid 컨테이너가 아닌 글자 요소에 붙인다.)
 - EN/KO 버튼(`#langBtn`)을 누르면 `js/i18n.js`가 `lang` 값과 `body` 클래스, 버튼 글자를 바꾼다.
 - 언어별로 다른 이미지는 JS에서 `src`를 바꾼다. 지금은 ISO 인증서 2장이 해당된다(`iso-9001-ko/en.jpg`, `iso-14001-ko/en.jpg`). `#img-iso9001`, `#img-iso14001`과 팝업(`openCert`) 두 곳 모두 처리한다.
 - 언어별 이미지를 추가하면 `-ko` / `-en` 접미사로 짝을 맞춘다.
@@ -77,7 +84,7 @@ images/           모든 이미지·영상
 - 인증서(`iso-*`, `venture-cert`, `patent-cert`)와 `spec-chart`는 확대해서 글씨를 읽는 용도라 **화질을 낮추지 않는다.** JPG 원본 그대로 둔다.
 - 영상은 H.264, CRF 25, 오디오 제거, `+faststart`로 인코딩한다(무음 자동재생이라 소리를 쓰지 않음). poster는 첫 프레임이다.
 - `<img>`에는 `alt`, 실제 픽셀 `width`/`height`, `loading="lazy"`, `decoding="async"`를 붙인다. 첫 화면(히어로)은 영상과 CSS 배경이라 lazy 대상이 없다.
-- CSS가 `aspect-ratio`로 높이를 정하는 이미지(`.cert-card img`, `.company-photo img`)는 `height:auto`가 있어야 `height` 속성에 끌려가지 않는다. 새 규칙을 만들 때도 같이 넣는다.
+- CSS가 `aspect-ratio`로 높이를 정하는 이미지는 `height:auto`(또는 컨테이너에 비율을 주고 `height:100%`)가 있어야 `height` 속성에 끌려가지 않는다. 지금은 `.cert img`가 `height:auto`, 사진들은 컨테이너 비율 + `object-fit:cover`다.
 - 변환 도구: ffmpeg (`winget install Gyan.FFmpeg`). 예)
   `ffmpeg -i 원본.jpg -vf "scale='min(1280,iw)':-2:flags=lanczos" -c:v libwebp -quality 80 -compression_level 6 images/이름.webp`
 
