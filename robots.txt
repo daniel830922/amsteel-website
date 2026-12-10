@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /CLAUDE.md
+
+Sitemap: https://www.amsteel.co.kr/sitemap.xml

@@ -6,6 +6,7 @@ const langBtn = document.getElementById('langBtn');
 langBtn.addEventListener('click', () => {
   lang = lang === 'ko' ? 'en' : 'ko';
   document.body.className = 'lang-' + lang;
+  document.documentElement.lang = lang;   // 화면 낭독기·번역기가 현재 언어를 알도록
   langBtn.textContent = lang === 'ko' ? 'EN' : 'KO';
   // ISO 인증서 이미지 교체
   const iso9001 = document.getElementById('img-iso9001');

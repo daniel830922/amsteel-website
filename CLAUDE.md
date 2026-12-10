@@ -8,6 +8,16 @@ GitHub Pages(`daniel830922/amsteel-website`, `main` 브랜치)로 배포하는 �
 - DNS는 가비아 네임서버(`ns.gabia.co.kr`)에서 관리한다. 같은 도메인으로 하이웍스 메일을 쓰므로 **MX, TXT(SPF·DKIM 등), `mail` CNAME은 절대 수정·삭제하지 않는다.** 루트(`@`)에는 CNAME을 만들지 않는다(MX가 끊긴다). 웹용 레코드는 `www` CNAME과 루트 A/AAAA만 쓴다.
 - `CNAME` 파일은 DNS가 연결된 뒤에 push한다. DNS보다 먼저 올라가면 github.io 주소가 아직 열리지 않는 www로 이동해 사이트가 안 보인다.
 
+## 검색 노출 (SEO)
+
+- `<head>`에 title, description, canonical(`https://www.amsteel.co.kr/`), Open Graph·Twitter 카드, 파비콘, JSON-LD(Organization·WebSite)가 있다. 회사 정보는 푸터에 공개된 것만 쓴다. 바꾸면 푸터와 JSON-LD를 함께 고친다.
+- 공유 미리보기 이미지 `images/og-image.jpg`(1200×630)는 `factory.webp` 위에 로고·문구를 얹어 만든 것이다.
+- 파비콘: `favicon.svg`(CI의 'A' = 파란 사선 + 흰 다리), `favicon.ico`, `apple-touch-icon.png`, `images/favicon-32.png`, `images/icon-192/512.png`, `site.webmanifest`.
+- `sitemap.xml`·`robots.txt`는 저장소 루트에 있다. 내용이 크게 바뀌면 sitemap의 `lastmod`를 갱신한다.
+- h1은 첫 화면 제목 1개뿐이다(ko/en은 안쪽 `span`으로 나눔). 섹션 제목은 h2, 항목은 h3.
+- 한/영 전환은 JS라 검색엔진은 한국어(기본)만 읽는다. 영어 검색이 필요하면 `/en/` 별도 페이지 + hreflang을 검토한다(미구현).
+- 네이버·구글 소유 확인은 `<head>`의 주석 처리된 `naver-site-verification` / `google-site-verification` 메타에 값을 넣는 방식으로 한다(DNS TXT 추가 불필요).
+
 ## 작업 규칙
 
 - 답변은 항상 한국어로 한다.
