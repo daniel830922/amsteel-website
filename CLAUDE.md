@@ -64,11 +64,22 @@ images/           모든 이미지·영상
 ## 이미지 경로 규칙
 
 - 모든 이미지·영상은 `images/` 한 폴더에 둔다. `image/` 같은 다른 폴더는 만들지 않는다.
-- 파일 이름은 소문자 + 하이픈(`hero-1.jpg`, `iso-9001-ko.jpg`)으로 한다. GitHub Pages는 대소문자를 구분하므로 `Sendzimir.jpg`와 `sendzimir.jpg`는 다른 파일이다.
+- 파일 이름은 소문자 + 하이픈(`hero-1.webp`, `iso-9001-ko.jpg`)으로 한다. GitHub Pages는 대소문자를 구분하므로 `Sendzimir.jpg`와 `sendzimir.jpg`는 다른 파일이다.
 - 경로는 항상 상대경로를 쓴다. 사이트가 `/amsteel-website/` 하위 경로에서 열리므로 `/images/...`처럼 `/`로 시작하는 경로는 깨진다.
   - HTML·JS에서: `./images/파일명`
   - CSS에서: `../images/파일명` (CSS 파일 위치 기준)
-- 히어로 슬라이드는 `images/hero-1.jpg` ~ `hero-5.jpg`, 영상은 `images/hero-video.mp4`다.
+- 히어로 슬라이드는 `images/hero-1.webp` ~ `hero-5.webp`, 영상은 `images/hero-video.mp4`, 영상 poster는 `images/hero-poster.webp`다.
+
+## 이미지·영상 최적화 규칙
+
+- 원본은 `_originals/`에 보관한다. 이 폴더는 `.gitignore`에 들어 있어 저장소에 올라가지 않는다.
+- 일반 사진(설비, 회사, 적용분야)은 가로 **1280px**, 히어로 사진은 가로 **1600px**까지 줄이고 **WebP(품질 80)**로 저장한다. 화면 표시 크기의 약 2배다.
+- 인증서(`iso-*`, `venture-cert`, `patent-cert`)와 `spec-chart`는 확대해서 글씨를 읽는 용도라 **화질을 낮추지 않는다.** JPG 원본 그대로 둔다.
+- 영상은 H.264, CRF 25, 오디오 제거, `+faststart`로 인코딩한다(무음 자동재생이라 소리를 쓰지 않음). poster는 첫 프레임이다.
+- `<img>`에는 `alt`, 실제 픽셀 `width`/`height`, `loading="lazy"`, `decoding="async"`를 붙인다. 첫 화면(히어로)은 영상과 CSS 배경이라 lazy 대상이 없다.
+- CSS가 `aspect-ratio`로 높이를 정하는 이미지(`.cert-card img`, `.company-photo img`)는 `height:auto`가 있어야 `height` 속성에 끌려가지 않는다. 새 규칙을 만들 때도 같이 넣는다.
+- 변환 도구: ffmpeg (`winget install Gyan.FFmpeg`). 예)
+  `ffmpeg -i 원본.jpg -vf "scale='min(1280,iw)':-2:flags=lanczos" -c:v libwebp -quality 80 -compression_level 6 images/이름.webp`
 
 ## 로컬 확인
 

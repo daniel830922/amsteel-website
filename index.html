@@ -41,12 +41,12 @@
 <!-- HERO -->
 <section id="home">
   <div class="hero-media-wrap">
-    <video id="hero-video" src="./images/hero-video.mp4" autoplay muted playsinline style="width:100%;height:100%;object-fit:cover;filter:brightness(1.2);opacity:1;transition:opacity 1.8s;position:absolute;inset:0"></video>
-    <div class="hero-slide" style="background-image:url('./images/hero-1.jpg')"></div>
-    <div class="hero-slide" style="background-image:url('./images/hero-2.jpg')"></div>
-    <div class="hero-slide" style="background-image:url('./images/hero-3.jpg')"></div>
-    <div class="hero-slide" style="background-image:url('./images/hero-4.jpg')"></div>
-    <div class="hero-slide" style="background-image:url('./images/hero-5.jpg')"></div>
+    <video id="hero-video" src="./images/hero-video.mp4" poster="./images/hero-poster.webp" autoplay muted playsinline style="width:100%;height:100%;object-fit:cover;filter:brightness(1.2);opacity:1;transition:opacity 1.8s;position:absolute;inset:0"></video>
+    <div class="hero-slide" style="background-image:url('./images/hero-1.webp')"></div>
+    <div class="hero-slide" style="background-image:url('./images/hero-2.webp')"></div>
+    <div class="hero-slide" style="background-image:url('./images/hero-3.webp')"></div>
+    <div class="hero-slide" style="background-image:url('./images/hero-4.webp')"></div>
+    <div class="hero-slide" style="background-image:url('./images/hero-5.webp')"></div>
   </div>
   <div class="hero-overlay"></div>
   <div class="hero-mesh"></div>
@@ -98,20 +98,20 @@
       <!-- 인증서 4개 한 줄 -->
       <div class="cert-grid">
         <div class="cert-card" onclick="openCert('iso-9001')">
-          <img id="img-iso9001" src="./images/iso-9001-ko.jpg" alt="ISO 9001">
+          <img id="img-iso9001" src="./images/iso-9001-ko.jpg" alt="ISO 9001" width="752" height="1066" loading="lazy" decoding="async">
           <div class="cert-card-label">ISO 9001</div>
         </div>
         <div class="cert-card" onclick="openCert('iso-14001')">
-          <img id="img-iso14001" src="./images/iso-14001-ko.jpg" alt="ISO 14001">
+          <img id="img-iso14001" src="./images/iso-14001-ko.jpg" alt="ISO 14001" width="747" height="1065" loading="lazy" decoding="async">
           <div class="cert-card-label">ISO 14001</div>
         </div>
         <div class="cert-card" onclick="openCert('venture')">
-          <img src="./images/venture-cert.jpg" alt="벤처기업확인서">
+          <img src="./images/venture-cert.jpg" alt="벤처기업확인서" width="657" height="931" loading="lazy" decoding="async">
           <div class="cert-card-label ko">벤처기업 인증</div>
           <div class="cert-card-label en">Venture Cert.</div>
         </div>
         <div class="cert-card" onclick="openCert('patent')">
-          <img src="./images/patent-cert.jpg" alt="특허증">
+          <img src="./images/patent-cert.jpg" alt="특허증" width="747" height="1057" loading="lazy" decoding="async">
           <div class="cert-card-label ko">특허증</div>
           <div class="cert-card-label en">Patent Cert.</div>
         </div>
@@ -119,7 +119,7 @@
     </div>
     <div>
       <div class="company-photo">
-        <img src="./images/factory.jpg" alt="에이엠스틸 전경">
+        <img src="./images/factory.webp" alt="에이엠스틸 전경" width="1280" height="720" loading="lazy" decoding="async">
         <div class="company-photo-label ko">에이엠스틸 사무동 · 공장동 | 경기도 안산시</div>
         <div class="company-photo-label en">AMSTEEL Office & Factory | Ansan, Gyeonggi-do</div>
       </div>
@@ -151,7 +151,7 @@
   </div>
   <div class="prod-grid">
     <div class="pcard">
-      <div class="pimg"><img src="./images/product-ultra.jpg" alt="STS 초극박 정밀재"></div>
+      <div class="pimg"><img src="./images/product-ultra.jpg" alt="STS 초극박 정밀재" width="170" height="158" loading="lazy" decoding="async"></div>
       <div class="pbody">
         <div class="ptag">🏆 Korea's First & Only</div>
         <div class="pname ko">STS 초극박 정밀재</div>
@@ -164,7 +164,7 @@
       </div>
     </div>
     <div class="pcard">
-      <div class="pimg"><img src="./images/product-coil.jpg" alt="STS 정밀재 코일"></div>
+      <div class="pimg"><img src="./images/product-coil.jpg" alt="STS 정밀재 코일" width="135" height="141" loading="lazy" decoding="async"></div>
       <div class="pbody">
         <div class="ptag">Flagship Product</div>
         <div class="pname ko">STS 정밀재 코일 / 판재</div>
@@ -177,7 +177,7 @@
       </div>
     </div>
     <div class="pcard">
-      <div class="pimg"><img src="./images/product-standard.jpg" alt="STS 일반재"></div>
+      <div class="pimg"><img src="./images/product-standard.jpg" alt="STS 일반재" width="119" height="114" loading="lazy" decoding="async"></div>
       <div class="pbody">
         <div class="ptag">Wide Range</div>
         <div class="pname ko">STS 일반재 / 판재</div>
@@ -245,7 +245,7 @@
   <p class="sdesc en">Automotive, EV batteries, IoT, ICT components and beyond.</p>
   <div class="app-grid">
     <div class="acard">
-      <div class="acard-img"><img src="./images/app-battery.png" alt="2차전지 ESS"><div class="acard-img-overlay"></div></div>
+      <div class="acard-img"><img src="./images/app-battery.webp" alt="2차전지 ESS" width="1280" height="1280" loading="lazy" decoding="async"><div class="acard-img-overlay"></div></div>
       <div class="acard-body">
         <div class="acard-label"><span class="acard-dot"></span><div class="aname ko">2차전지 / ESS</div><div class="aname en">Battery / ESS</div></div>
         <div class="aproducts ko">원통형 배터리 · 배터리케이스 · 연료전지 분리판<br>배터리셀 파우치 · EV 경량화 소재</div>
@@ -253,7 +253,7 @@
       </div>
     </div>
     <div class="acard">
-      <div class="acard-img"><img src="./images/app-mobile.png" alt="모바일 전자"><div class="acard-img-overlay"></div></div>
+      <div class="acard-img"><img src="./images/app-mobile.webp" alt="모바일 전자" width="1280" height="698" loading="lazy" decoding="async"><div class="acard-img-overlay"></div></div>
       <div class="acard-body">
         <div class="acard-label"><span class="acard-dot"></span><div class="aname ko">모바일 / 전자</div><div class="aname en">Mobile / Electronics</div></div>
         <div class="aproducts ko">스마트폰 내장재 · Vapor Chamber · Foldable Display Hinge<br>프린터 부품 · IoT 기기 소재</div>
@@ -261,7 +261,7 @@
       </div>
     </div>
     <div class="acard">
-      <div class="acard-img"><img src="./images/app-auto.png" alt="자동차 EV"><div class="acard-img-overlay"></div></div>
+      <div class="acard-img"><img src="./images/app-auto.webp" alt="자동차 EV" width="1280" height="698" loading="lazy" decoding="async"><div class="acard-img-overlay"></div></div>
       <div class="acard-body">
         <div class="acard-label"><span class="acard-dot"></span><div class="aname ko">자동차 / EV</div><div class="aname en">Automotive / EV</div></div>
         <div class="aproducts ko">자동차 가스켓 · Bellows · EGR Cooler<br>ABS Sol V/V · 브레이크패드 스프링</div>
@@ -269,7 +269,7 @@
       </div>
     </div>
     <div class="acard">
-      <div class="acard-img"><img src="./images/app-industry.png" alt="산업용"><div class="acard-img-overlay"></div></div>
+      <div class="acard-img"><img src="./images/app-industry.webp" alt="산업용" width="1280" height="698" loading="lazy" decoding="async"><div class="acard-img-overlay"></div></div>
       <div class="acard-body">
         <div class="acard-label"><span class="acard-dot"></span><div class="aname ko">산업용</div><div class="aname en">Industrial</div></div>
         <div class="aproducts ko">화학정제필터 · OPGW · 주름관 · 샤워기줄<br>메탈카드 · 안경테 · 주사침 · 믹서기 칼날</div>
@@ -291,7 +291,7 @@
   <p class="sdesc sdesc-w en">All facilities in-house built & operated — unmatched cost efficiency and optimal quality.</p>
   <div class="fac-grid">
     <div class="fcard">
-      <div class="fcard-photo"><img src="./images/sendzimir.jpg" alt="초정밀 압연기"><div class="fcard-overlay"></div></div>
+      <div class="fcard-photo"><img src="./images/sendzimir.webp" alt="초정밀 압연기" width="1280" height="720" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
       <div class="fcard-body">
         <span class="fbadge">🏆 국내 최초·유일</span>
         <div class="fname ko">초정밀 압연기 (5μm)</div>
@@ -301,7 +301,7 @@
       </div>
     </div>
     <div class="fcard">
-      <div class="fcard-photo"><img src="./images/sendzimir2.jpg" alt="정밀 압연기"><div class="fcard-overlay"></div></div>
+      <div class="fcard-photo"><img src="./images/sendzimir2.webp" alt="정밀 압연기" width="1280" height="720" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
       <div class="fcard-body">
         <span class="fbadge">특허 등록 '24.10</span>
         <div class="fname ko">정밀 압연기 (30μm)</div>
@@ -311,7 +311,7 @@
       </div>
     </div>
     <div class="fcard">
-      <div class="fcard-photo"><img src="./images/bal-line.jpg" alt="BAL 라인"><div class="fcard-overlay"></div></div>
+      <div class="fcard-photo"><img src="./images/bal-line.webp" alt="BAL 라인" width="1280" height="720" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
       <div class="fcard-body">
         <span class="fbadge">자체 제작 · '24.9 완공</span>
         <div class="fname ko">광휘소둔 열처리 라인 (BAL)</div>
@@ -321,7 +321,7 @@
       </div>
     </div>
     <div class="fcard">
-      <div class="fcard-photo"><img src="./images/tll-line.jpg" alt="TLL 라인"><div class="fcard-overlay"></div></div>
+      <div class="fcard-photo"><img src="./images/tll-line.webp" alt="TLL 라인" width="1280" height="720" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
       <div class="fcard-body">
         <span class="fbadge">품질 보증</span>
         <div class="fname ko">형상교정 라인 (TLL)</div>
@@ -331,7 +331,7 @@
       </div>
     </div>
     <div class="fcard">
-      <div class="fcard-photo"><img src="./images/h2-gen.jpg" alt="수소가스 발생기"><div class="fcard-overlay"></div></div>
+      <div class="fcard-photo"><img src="./images/h2-gen.webp" alt="수소가스 발생기" width="1280" height="720" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
       <div class="fcard-body">
         <span class="fbadge">업계 최초 도입</span>
         <div class="fname ko">수소가스 발생기</div>
@@ -341,7 +341,7 @@
       </div>
     </div>
     <div class="fcard">
-      <div class="fcard-photo"><img src="./images/dgl-line.jpg" alt="DGL 탈지 라인"><div class="fcard-overlay"></div></div>
+      <div class="fcard-photo"><img src="./images/dgl-line.webp" alt="DGL 탈지 라인" width="1280" height="580" loading="lazy" decoding="async"><div class="fcard-overlay"></div></div>
       <div class="fcard-body">
         <span class="fbadge">'26.1 완공</span>
         <div class="fname ko">고청정 탈지 라인 (DGL)</div>
@@ -589,7 +589,7 @@
 <div id="spec-modal" class="modal" onclick="closeModal('spec-modal',event)">
   <div class="modal-inner">
     <button class="modal-close" onclick="document.getElementById('spec-modal').classList.remove('open')">✕</button>
-    <img src="./images/spec-chart.jpg" alt="제조 가능 범위" onclick="event.stopPropagation()" style="display:block;max-width:100%;max-height:88vh;border-radius:16px;box-shadow:0 24px 80px rgba(0,0,0,.5)">
+    <img src="./images/spec-chart.jpg" alt="제조 가능 범위" onclick="event.stopPropagation()" style="display:block;max-width:100%;max-height:88vh;border-radius:16px;box-shadow:0 24px 80px rgba(0,0,0,.5)" loading="lazy" decoding="async">
   </div>
 </div>
 
