@@ -2,6 +2,12 @@
 
 GitHub Pages(`daniel830922/amsteel-website`, `main` 브랜치)로 배포하는 정적 사이트다. 빌드 도구는 없고 파일을 그대로 올린다.
 
+## 도메인
+
+- 대표 주소는 `https://www.amsteel.co.kr`이다. 저장소 루트의 `CNAME` 파일(내용 `www.amsteel.co.kr`)이 GitHub Pages 커스텀 도메인을 정한다. `amsteel.co.kr`과 `daniel830922.github.io/amsteel-website/`는 www로 자동 이동한다.
+- DNS는 가비아 네임서버(`ns.gabia.co.kr`)에서 관리한다. 같은 도메인으로 하이웍스 메일을 쓰므로 **MX, TXT(SPF·DKIM 등), `mail` CNAME은 절대 수정·삭제하지 않는다.** 루트(`@`)에는 CNAME을 만들지 않는다(MX가 끊긴다). 웹용 레코드는 `www` CNAME과 루트 A/AAAA만 쓴다.
+- `CNAME` 파일은 DNS가 연결된 뒤에 push한다. DNS보다 먼저 올라가면 github.io 주소가 아직 열리지 않는 www로 이동해 사이트가 안 보인다.
+
 ## 작업 규칙
 
 - 답변은 항상 한국어로 한다.
