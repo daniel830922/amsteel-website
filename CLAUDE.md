@@ -14,6 +14,10 @@ GitHub Pages(`daniel830922/amsteel-website`, `main` 브랜치)로 배포하는 �
 - [Web3Forms](https://web3forms.com)로 `sccho@amsteel.co.kr`에 발송한다. 서버가 없으므로 브라우저에서 `https://api.web3forms.com/submit`로 바로 보낸다.
 - `WEB3FORMS_ACCESS_KEY`는 공개돼도 되는 값이다. 등록된 수신 주소로만 보낼 수 있다. 비어 있으면 발송하지 않고 mailto로 보낼지 묻는다.
 - 스팸 방지: 숨은 허니팟 칸 `#f-website`(CSS `.hp-field`)가 채워졌거나 페이지를 연 지 3초 안에 보내면 봇으로 보고, 성공 메시지만 띄우고 발송하지 않는다.
+- 문의 유형 칩(`input[name=itype]`: 견적·샘플·기술 상담·기타)을 제목(`[AMSTEEL 홈페이지 문의 · 유형]`)과 본문 '문의 유형'에 넣는다.
+- 발송에 성공하면 alert 대신 폼 카드 안에 접수 완료 화면(`#formDone`, `showInquiryDone()` / `resetInquiry()`)을 보여준다.
+- 제품 카드의 '이 제품 문의하기'(`.prod-ask`, `data-ask`=제품명)는 규격 칸에 제품명을 채우고 '견적'을 고른다.
+- 따라다니는 문의 버튼(`#askFloat`)은 첫 화면을 지나면 보이고 문의 섹션에서는 숨는다. 모바일에서는 화면 아래 '전화 · 제품 문의하기' 바가 된다.
 - 필수값은 이름, 이메일(형식 검사 포함), 문의 내용이다. 발송 중에는 한/영 버튼을 모두 비활성화해 중복 클릭을 막는다.
 - 메시지는 `INQUIRY_MSG`에 한/영 쌍으로 둔다. 실패하면 mailto로 보낼지 확인창으로 묻는다.
 - 무료 한도는 월 250건이다. 하이웍스에서 Web3Forms 발신 주소를 스팸 허용 목록에 넣어 두어야 한다.
@@ -56,14 +60,17 @@ images/           모든 이미지·영상
 ## 화면 구성
 
 - 섹션: 첫 화면(`#home`) → 01 About → 02 Products → 03 Applications → 04 Facility → 05 News → 06 Contact → 푸터. 번호를 바꾸면 전체 메뉴(`#navLinks`), 오른쪽 섹션 표시(`#secDots`), 각 섹션의 `.sec-label` 세 곳을 함께 고친다.
-- 메뉴: 상단 가운데 동그라미 버튼(`#hamburger`)이 전체 메뉴 오버레이(`#navLinks.menu`)를 연다. 모든 화면 폭에서 같은 메뉴를 쓴다. Esc·메뉴 항목 클릭으로 닫힌다.
+- 메뉴: 상단 오른쪽(EN 버튼 왼쪽) 동그라미 버튼(`#hamburger`)이 오른쪽 정렬된 작은 패널(`#navLinks.menu`)을 연다. 메뉴 번호는 흰색. 모든 화면 폭에서 같은 메뉴를 쓴다. Esc·바깥 클릭·메뉴 항목 클릭으로 닫힌다.
+- 섹션 바탕: 흰(About) → 회색(Products) → 어두움(Applications) → 흰(Facility) → 회색(News) → 어두움(Contact). 클래스는 `.sec`(회색), `.sec-white`, `.sec-dark`.
 - 현재 섹션: 상단 바 `#navSec`(예: 04 / 06 FACILITY)와 1600px 이상 화면의 오른쪽 `#secDots`가 표시한다.
-- 자석 스크롤: `html{scroll-snap-type:y proximity}` + `.hero,.sec{scroll-snap-align:start}`. 섹션 시작점 근처에서 멈추면 섹션 맨 위에 맞춘다. 섹션이 화면보다 길어서 `mandatory`는 쓰지 않는다.
+- 자석 스크롤(scroll-snap)은 쓰지 않는다. 섹션이 한 화면보다 길어서(1.1~3.3배) 붙이면 위아래가 잘려 보인다. 섹션 구분은 바탕색 교차로 한다.
 - 공정 흐름: INCOMING → ZRM → BAL → DGL → TLL → QC/QA → DELIVERY. 아래에 핵심 4개 라인 단면도(`images/process-*.webp`, 원본은 `_originals/`)를 가로 스크롤로 잇는다. 단면도 바탕색은 `--line-bg`(`#ECEEF2`)와 맞춘다.
 
 ## CI 로고
 
-- 로고는 `index.html`에 인라인 SVG(`<svg class="ci">`)로 네비와 푸터 두 곳에 들어 있다. 사선 마크는 `.logo-mark`(CI 블루), 글자는 `.logo-type`(`currentColor`, 어두운 바탕에선 흰색)이다.
+- 로고는 `index.html`에 인라인 SVG로 두 곳에 들어 있다.
+  - 상단 네비: `<svg class="ci ci-word">` — AMSTEEL 워드마크만(ADVANCED MATERIAL 없음), 전부 흰색, 높이 22px.
+  - 푸터: `<svg class="ci">` — 전체 CI, 사선 마크 `.logo-mark`는 CI 블루, 글자 `.logo-type`은 `currentColor`.
 - 파일 버전: `images/amsteel-logo.svg`(흰 바탕용, 다크 글자), `images/amsteel-logo-reverse.svg`(어두운 바탕용, 흰 글자).
 - 로고 모양을 손으로 다시 그리지 않는다. CI 원본에서 뽑은 패스를 그대로 쓴다.
 
@@ -84,6 +91,7 @@ images/           모든 이미지·영상
   - HTML·JS에서: `./images/파일명`
   - CSS에서: `../images/파일명` (CSS 파일 위치 기준)
 - 히어로 슬라이드는 `images/hero-1.webp` ~ `hero-5.webp`, 영상은 `images/hero-video.mp4`, 영상 poster는 `images/hero-poster.webp`다.
+- 히어로 영상은 원본(`_originals/hero-video.mp4`, 8초)의 3초 지점부터 자른 5초짜리다(지구 구간 제거). 우하단 생성 AI 워터마크가 빠지도록 가장자리 6%를 잘라내고 다시 1280×720으로 맞췄다. 이전 버전은 `_originals/hero-video-v1-earth.mp4`.
 
 ## 이미지·영상 최적화 규칙
 
@@ -100,4 +108,4 @@ images/           모든 이미지·영상
 
 `file://`로 열면 영상이 재생되지 않을 수 있으니 로컬 서버로 연다. 예: 폴더에서 `npx serve` 또는 `python -m http.server` 실행 후 브라우저에서 열기.
 
-확인할 것: 한/영 전환과 ISO 이미지 교체, 히어로 반복(영상 약 8초 → 사진 5장 각 3.5초 → 다시 영상), 인증서 4장·제조 범위 팝업(✕, 바깥 클릭, Esc로 닫힘), 스크롤 시 맨 위로 버튼과 네비 활성화, 모바일 폭에서 햄버거 메뉴.
+확인할 것: 한/영 전환과 ISO 이미지 교체, 히어로 반복(영상 약 5초 → 사진 5장 각 3.5초 → 다시 영상), 인증서 4장·제조 범위 팝업(✕, 바깥 클릭, Esc로 닫힘), 스크롤 시 맨 위로 버튼과 네비 활성화, 모바일 폭에서 햄버거 메뉴.
